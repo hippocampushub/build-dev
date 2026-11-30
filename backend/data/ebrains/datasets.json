@@ -3321,71 +3321,6 @@
     "source": "EBRAINS"
   },
   {
-    "source_id": "ebrains-51ad4f55-6fe2-4513-85fc-449fead4c998",
-    "id": "51ad4f55-6fe2-4513-85fc-449fead4c998",
-    "type": "dataset",
-    "kg_type": [
-      "Dataset version"
-    ],
-    "name": "Hippocampal image volume derived from Thy1-GFP-M transgenic mouse (v1)",
-    "version": "v1",
-    "description": "Reconstruction of the hippocampus of a Thy1-GFP-M transgenic mouse, where a subset of pyramidal neurons and of interneurons are labeled. Data obtained with serial two-photon tomography.",
-    "new_in_this_version": null,
-    "accessibility": "free access",
-    "released_at": "2018-06-06",
-    "region": [
-      "hippocampal region (Allen Mouse Brain Atlas)"
-    ],
-    "species": [
-      "Mus musculus"
-    ],
-    "keywords": [
-      "Thy-1"
-    ],
-    "experimental_approach": [
-      "morphology"
-    ],
-    "techniques": [
-      "CLARITY/TDE",
-      "light microscopy",
-      "spatial registration"
-    ],
-    "preparation": [
-      "ex vivo"
-    ],
-    "study_targets": [
-      "pyramidal cell",
-      "interneuron"
-    ],
-    "custodians": [
-      "Pavone, F. S."
-    ],
-    "contributors": [
-      "Pavone, F. S.",
-      "Silvestri, L."
-    ],
-    "projects": [
-      "Hippocampus reconstruction"
-    ],
-    "publications": [],
-    "doi": "10.25493/PMDH-FW1",
-    "license": {
-      "label": "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
-    },
-    "data_descriptor": null,
-    "file_repository_id": "d16163d4-208b-48c5-a597-56882ecc4fee",
-    "page_link": "https://search.kg.ebrains.eu/instances/51ad4f55-6fe2-4513-85fc-449fead4c998",
-    "download_link": "https://doi.org/10.25493/PMDH-FW1",
-    "identifiers": [
-      "https://kg.ebrains.eu/api/instances/51ad4f55-6fe2-4513-85fc-449fead4c998",
-      "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/51ad4f55-6fe2-4513-85fc-449fead4c998",
-      "8fb1a664ca3390bae960cc1aa11f5827",
-      "https://doi.org/10.25493/PMDH-FW1"
-    ],
-    "source": "EBRAINS"
-  },
-  {
     "source_id": "ebrains-b08a7dbc-7c75-4ce7-905b-690b2b1e8957",
     "id": "b08a7dbc-7c75-4ce7-905b-690b2b1e8957",
     "type": "dataset",
@@ -3451,6 +3386,71 @@
       "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/b08a7dbc-7c75-4ce7-905b-690b2b1e8957",
       "https://kg.ebrains.eu/api/instances/b08a7dbc-7c75-4ce7-905b-690b2b1e8957",
       "https://doi.org/10.25493/JQ30-E08"
+    ],
+    "source": "EBRAINS"
+  },
+  {
+    "source_id": "ebrains-51ad4f55-6fe2-4513-85fc-449fead4c998",
+    "id": "51ad4f55-6fe2-4513-85fc-449fead4c998",
+    "type": "dataset",
+    "kg_type": [
+      "Dataset version"
+    ],
+    "name": "Hippocampal image volume derived from Thy1-GFP-M transgenic mouse (v1)",
+    "version": "v1",
+    "description": "Reconstruction of the hippocampus of a Thy1-GFP-M transgenic mouse, where a subset of pyramidal neurons and of interneurons are labeled. Data obtained with serial two-photon tomography.",
+    "new_in_this_version": null,
+    "accessibility": "free access",
+    "released_at": "2018-06-06",
+    "region": [
+      "hippocampal region (Allen Mouse Brain Atlas)"
+    ],
+    "species": [
+      "Mus musculus"
+    ],
+    "keywords": [
+      "Thy-1"
+    ],
+    "experimental_approach": [
+      "morphology"
+    ],
+    "techniques": [
+      "CLARITY/TDE",
+      "light microscopy",
+      "spatial registration"
+    ],
+    "preparation": [
+      "ex vivo"
+    ],
+    "study_targets": [
+      "pyramidal cell",
+      "interneuron"
+    ],
+    "custodians": [
+      "Pavone, F. S."
+    ],
+    "contributors": [
+      "Pavone, F. S.",
+      "Silvestri, L."
+    ],
+    "projects": [
+      "Hippocampus reconstruction"
+    ],
+    "publications": [],
+    "doi": "10.25493/PMDH-FW1",
+    "license": {
+      "label": "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
+    },
+    "data_descriptor": null,
+    "file_repository_id": "d16163d4-208b-48c5-a597-56882ecc4fee",
+    "page_link": "https://search.kg.ebrains.eu/instances/51ad4f55-6fe2-4513-85fc-449fead4c998",
+    "download_link": "https://doi.org/10.25493/PMDH-FW1",
+    "identifiers": [
+      "https://kg.ebrains.eu/api/instances/51ad4f55-6fe2-4513-85fc-449fead4c998",
+      "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/51ad4f55-6fe2-4513-85fc-449fead4c998",
+      "8fb1a664ca3390bae960cc1aa11f5827",
+      "https://doi.org/10.25493/PMDH-FW1"
     ],
     "source": "EBRAINS"
   },
@@ -4137,6 +4137,73 @@
     "source": "EBRAINS"
   },
   {
+    "source_id": "ebrains-a1f4563e-2c7f-4412-a83e-730e70875b30",
+    "id": "a1f4563e-2c7f-4412-a83e-730e70875b30",
+    "type": "dataset",
+    "kg_type": [
+      "Dataset version"
+    ],
+    "name": "All-viral tracing of monosynaptic inputs to single birthdate-defined neurons in the intact brain (v1)",
+    "version": "v1",
+    "description": "These data were collected to determine if a modified rabies virus carrying channelrhodopsin 2 can be used to identify the functional properties of cells in the medial entorhinal cortex that provide monosynaptic input to cells in the hippocampus. Tetrode recordings from two mice freely foraging in an open field arena were made, with subsequent laser stimulation trials to identify which of the recorded cells project directly to the hippocampus. The dataset includes spike times, position data and laser onset times from nine open field sessions, nine laser stimulation sessions and a total of seven cells (one of which was recorded across six consecutive open field sessions). The data can be reused to investigate the firing properties of cells expressing a modified rabies virus.",
+    "new_in_this_version": "Version 1.0 of the dataset is provided in NWB v2.4.0 format. This dataset contains data from two mice, nine open field sessions, nine laser stimulation sessions, and a total of seven cells.",
+    "accessibility": "free access",
+    "released_at": "2023-05-09",
+    "region": [
+      "medial entorhinal cortex"
+    ],
+    "species": [
+      "Mus musculus"
+    ],
+    "keywords": [],
+    "experimental_approach": [
+      "neural connectivity",
+      "optogenetics",
+      "electrophysiology"
+    ],
+    "techniques": [
+      "optogenetic stimulation",
+      "tetrode extracellular electrophysiology"
+    ],
+    "preparation": [
+      "in vivo"
+    ],
+    "study_targets": [],
+    "custodians": [
+      "Moser, E. I."
+    ],
+    "contributors": [
+      "Jacobsen, R. I.",
+      "Nair, R. R.",
+      "Obenhaus, H.",
+      "Donato, F.",
+      "Slettmoen, T.",
+      "Moser, M.-B.",
+      "Moser, E. I."
+    ],
+    "projects": [],
+    "publications": [
+      "Jacobsen, R. I., Nair, R. R., Obenhaus, H. A., Donato, F., Slettmoen, T., Moser, M.-B., & Moser, E. I. (2022). All-viral tracing of monosynaptic inputs to single birthdate-defined neurons in the intact brain. Cell Reports Methods, 2(5), 100221. https://doi.org/10.1016/j.crmeth.2022.100221\n[DOI: 10.1016/j.crmeth.2022.100221]\n[DOI: 10.1016/j.crmeth.2022.100221]: https://doi.org/10.1016/j.crmeth.2022.100221"
+    ],
+    "doi": "10.25493/PH62-JRD",
+    "license": {
+      "label": "Creative Commons Attribution Non Commercial 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/legalcode"
+    },
+    "data_descriptor": {
+      "label": "https://data-proxy.ebrains.eu/api/permalinks/8be73e25-4157-4177-8567-5dd52603d019",
+      "url": "https://data-proxy.ebrains.eu/api/permalinks/8be73e25-4157-4177-8567-5dd52603d019?inline=true"
+    },
+    "file_repository_id": "2f720dbb-3876-4b36-8eec-317c21c8c40e",
+    "page_link": "https://search.kg.ebrains.eu/instances/a1f4563e-2c7f-4412-a83e-730e70875b30",
+    "download_link": "https://doi.org/10.25493/PH62-JRD",
+    "identifiers": [
+      "https://kg.ebrains.eu/api/instances/a1f4563e-2c7f-4412-a83e-730e70875b30",
+      "https://doi.org/10.25493/PH62-JRD"
+    ],
+    "source": "EBRAINS"
+  },
+  {
     "source_id": "ebrains-1d7f47f3-3416-4207-85bf-10382b31d87b",
     "id": "1d7f47f3-3416-4207-85bf-10382b31d87b",
     "type": "dataset",
@@ -4213,73 +4280,6 @@
     "identifiers": [
       "https://kg.ebrains.eu/api/instances/1d7f47f3-3416-4207-85bf-10382b31d87b",
       "https://doi.org/10.25493/ACKX-Q3J"
-    ],
-    "source": "EBRAINS"
-  },
-  {
-    "source_id": "ebrains-a1f4563e-2c7f-4412-a83e-730e70875b30",
-    "id": "a1f4563e-2c7f-4412-a83e-730e70875b30",
-    "type": "dataset",
-    "kg_type": [
-      "Dataset version"
-    ],
-    "name": "All-viral tracing of monosynaptic inputs to single birthdate-defined neurons in the intact brain (v1)",
-    "version": "v1",
-    "description": "These data were collected to determine if a modified rabies virus carrying channelrhodopsin 2 can be used to identify the functional properties of cells in the medial entorhinal cortex that provide monosynaptic input to cells in the hippocampus. Tetrode recordings from two mice freely foraging in an open field arena were made, with subsequent laser stimulation trials to identify which of the recorded cells project directly to the hippocampus. The dataset includes spike times, position data and laser onset times from nine open field sessions, nine laser stimulation sessions and a total of seven cells (one of which was recorded across six consecutive open field sessions). The data can be reused to investigate the firing properties of cells expressing a modified rabies virus.",
-    "new_in_this_version": "Version 1.0 of the dataset is provided in NWB v2.4.0 format. This dataset contains data from two mice, nine open field sessions, nine laser stimulation sessions, and a total of seven cells.",
-    "accessibility": "free access",
-    "released_at": "2023-05-09",
-    "region": [
-      "medial entorhinal cortex"
-    ],
-    "species": [
-      "Mus musculus"
-    ],
-    "keywords": [],
-    "experimental_approach": [
-      "neural connectivity",
-      "optogenetics",
-      "electrophysiology"
-    ],
-    "techniques": [
-      "optogenetic stimulation",
-      "tetrode extracellular electrophysiology"
-    ],
-    "preparation": [
-      "in vivo"
-    ],
-    "study_targets": [],
-    "custodians": [
-      "Moser, E. I."
-    ],
-    "contributors": [
-      "Jacobsen, R. I.",
-      "Nair, R. R.",
-      "Obenhaus, H.",
-      "Donato, F.",
-      "Slettmoen, T.",
-      "Moser, M.-B.",
-      "Moser, E. I."
-    ],
-    "projects": [],
-    "publications": [
-      "Jacobsen, R. I., Nair, R. R., Obenhaus, H. A., Donato, F., Slettmoen, T., Moser, M.-B., & Moser, E. I. (2022). All-viral tracing of monosynaptic inputs to single birthdate-defined neurons in the intact brain. Cell Reports Methods, 2(5), 100221. https://doi.org/10.1016/j.crmeth.2022.100221\n[DOI: 10.1016/j.crmeth.2022.100221]\n[DOI: 10.1016/j.crmeth.2022.100221]: https://doi.org/10.1016/j.crmeth.2022.100221"
-    ],
-    "doi": "10.25493/PH62-JRD",
-    "license": {
-      "label": "Creative Commons Attribution Non Commercial 4.0 International",
-      "url": "https://creativecommons.org/licenses/by-nc/4.0/legalcode"
-    },
-    "data_descriptor": {
-      "label": "https://data-proxy.ebrains.eu/api/permalinks/8be73e25-4157-4177-8567-5dd52603d019",
-      "url": "https://data-proxy.ebrains.eu/api/permalinks/8be73e25-4157-4177-8567-5dd52603d019?inline=true"
-    },
-    "file_repository_id": "2f720dbb-3876-4b36-8eec-317c21c8c40e",
-    "page_link": "https://search.kg.ebrains.eu/instances/a1f4563e-2c7f-4412-a83e-730e70875b30",
-    "download_link": "https://doi.org/10.25493/PH62-JRD",
-    "identifiers": [
-      "https://kg.ebrains.eu/api/instances/a1f4563e-2c7f-4412-a83e-730e70875b30",
-      "https://doi.org/10.25493/PH62-JRD"
     ],
     "source": "EBRAINS"
   },
@@ -5131,6 +5131,73 @@
     "source": "EBRAINS"
   },
   {
+    "source_id": "ebrains-40faae41-7e72-4c3c-9abf-91dea149158d",
+    "id": "40faae41-7e72-4c3c-9abf-91dea149158d",
+    "type": "dataset",
+    "kg_type": [
+      "Dataset version"
+    ],
+    "name": "Electrophysiological recordings of hippocampal CA1 units in rats during open field foraging (v1.0)",
+    "version": "v1.0",
+    "description": "This dataset contains electrophysiological recordings of more than a thousand single units from the hippocampal subfield Cornu Ammonis 1 of 5 male Long Evans rats, obtained while the animals foraged for chocolate cereal crumbs in a 150x150 cm (squared) open field arena. The units were recorded during a total of 114 sessions—all of which lasted for at least twenty minutes or longer. The data was collected to investigate the possible occurrence of egocentric tuning in hippocampal neurons in rats. Well-trained rats were chronically implanted with drives that guided tetrode electrodes into the target brain region and local field potentials were recorded using either a AxonaLtd daqUSB or Neuralynx system; in both cases with an overhead camera tracking two LEDs on the head stage of the animal to register the 2D position of the animal. The data may be used to investigate the spatial properties of CA1 cells in the non-changing standard “open field session”.",
+    "new_in_this_version": "This dataset contains recordings of approximately 1000 single units recorded from the hippocampal CA1 field in 5 male Long Evans rats. The data were collected during 114 open field sessions in a 150x150 cm arena—familiar to the animals—while the animals foraged for chocolate treats. This is the first version of this dataset.",
+    "accessibility": "free access",
+    "released_at": "2024-11-06",
+    "region": [
+      "CA1 field of hippocampus"
+    ],
+    "species": [
+      "Rattus norvegicus"
+    ],
+    "keywords": [
+      "cell tuning",
+      "egocentrism",
+      "navigation",
+      "place cells"
+    ],
+    "experimental_approach": [
+      "electrophysiology",
+      "behavior"
+    ],
+    "techniques": [
+      "tetrode extracellular electrophysiology"
+    ],
+    "preparation": [
+      "in vivo"
+    ],
+    "study_targets": [
+      "hippocampus CA1 pyramidal neuron"
+    ],
+    "custodians": [
+      "Moser, E. I.",
+      "Blackstad, J. S."
+    ],
+    "contributors": [
+      "Blackstad, J. S.",
+      "Moser, E. I.",
+      "Moser, M.-B."
+    ],
+    "projects": [],
+    "publications": [],
+    "doi": "10.25493/36PM-H72",
+    "license": {
+      "label": "Creative Commons Attribution Share Alike 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode"
+    },
+    "data_descriptor": {
+      "label": "data-descriptor_91dea149158d.pdf",
+      "url": "https://data-proxy.ebrains.eu/api/v1/buckets/d-40faae41-7e72-4c3c-9abf-91dea149158d/data-descriptor_91dea149158d.pdf?inline=true"
+    },
+    "file_repository_id": "ede61d58-f763-4f34-85fe-0d98860f1b83",
+    "page_link": "https://search.kg.ebrains.eu/instances/40faae41-7e72-4c3c-9abf-91dea149158d",
+    "download_link": "https://doi.org/10.25493/36PM-H72",
+    "identifiers": [
+      "https://kg.ebrains.eu/api/instances/40faae41-7e72-4c3c-9abf-91dea149158d",
+      "https://doi.org/10.25493/36PM-H72"
+    ],
+    "source": "EBRAINS"
+  },
+  {
     "source_id": "ebrains-491959d5-054a-4ccf-8cd7-a2c0eb0ad806",
     "id": "491959d5-054a-4ccf-8cd7-a2c0eb0ad806",
     "type": "dataset",
@@ -5208,73 +5275,6 @@
     "identifiers": [
       "https://kg.ebrains.eu/api/instances/491959d5-054a-4ccf-8cd7-a2c0eb0ad806",
       "https://doi.org/10.25493/ZV53-KZ9"
-    ],
-    "source": "EBRAINS"
-  },
-  {
-    "source_id": "ebrains-40faae41-7e72-4c3c-9abf-91dea149158d",
-    "id": "40faae41-7e72-4c3c-9abf-91dea149158d",
-    "type": "dataset",
-    "kg_type": [
-      "Dataset version"
-    ],
-    "name": "Electrophysiological recordings of hippocampal CA1 units in rats during open field foraging (v1.0)",
-    "version": "v1.0",
-    "description": "This dataset contains electrophysiological recordings of more than a thousand single units from the hippocampal subfield Cornu Ammonis 1 of 5 male Long Evans rats, obtained while the animals foraged for chocolate cereal crumbs in a 150x150 cm (squared) open field arena. The units were recorded during a total of 114 sessions—all of which lasted for at least twenty minutes or longer. The data was collected to investigate the possible occurrence of egocentric tuning in hippocampal neurons in rats. Well-trained rats were chronically implanted with drives that guided tetrode electrodes into the target brain region and local field potentials were recorded using either a AxonaLtd daqUSB or Neuralynx system; in both cases with an overhead camera tracking two LEDs on the head stage of the animal to register the 2D position of the animal. The data may be used to investigate the spatial properties of CA1 cells in the non-changing standard “open field session”.",
-    "new_in_this_version": "This dataset contains recordings of approximately 1000 single units recorded from the hippocampal CA1 field in 5 male Long Evans rats. The data were collected during 114 open field sessions in a 150x150 cm arena—familiar to the animals—while the animals foraged for chocolate treats. This is the first version of this dataset.",
-    "accessibility": "free access",
-    "released_at": "2024-11-06",
-    "region": [
-      "CA1 field of hippocampus"
-    ],
-    "species": [
-      "Rattus norvegicus"
-    ],
-    "keywords": [
-      "cell tuning",
-      "egocentrism",
-      "navigation",
-      "place cells"
-    ],
-    "experimental_approach": [
-      "electrophysiology",
-      "behavior"
-    ],
-    "techniques": [
-      "tetrode extracellular electrophysiology"
-    ],
-    "preparation": [
-      "in vivo"
-    ],
-    "study_targets": [
-      "hippocampus CA1 pyramidal neuron"
-    ],
-    "custodians": [
-      "Moser, E. I.",
-      "Blackstad, J. S."
-    ],
-    "contributors": [
-      "Blackstad, J. S.",
-      "Moser, E. I.",
-      "Moser, M.-B."
-    ],
-    "projects": [],
-    "publications": [],
-    "doi": "10.25493/36PM-H72",
-    "license": {
-      "label": "Creative Commons Attribution Share Alike 4.0 International",
-      "url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode"
-    },
-    "data_descriptor": {
-      "label": "data-descriptor_91dea149158d.pdf",
-      "url": "https://data-proxy.ebrains.eu/api/v1/buckets/d-40faae41-7e72-4c3c-9abf-91dea149158d/data-descriptor_91dea149158d.pdf?inline=true"
-    },
-    "file_repository_id": "ede61d58-f763-4f34-85fe-0d98860f1b83",
-    "page_link": "https://search.kg.ebrains.eu/instances/40faae41-7e72-4c3c-9abf-91dea149158d",
-    "download_link": "https://doi.org/10.25493/36PM-H72",
-    "identifiers": [
-      "https://kg.ebrains.eu/api/instances/40faae41-7e72-4c3c-9abf-91dea149158d",
-      "https://doi.org/10.25493/36PM-H72"
     ],
     "source": "EBRAINS"
   },
@@ -5526,84 +5526,6 @@
     "source": "EBRAINS"
   },
   {
-    "source_id": "ebrains-c36421b9-ef48-487b-b162-1ce0b261dae0",
-    "id": "c36421b9-ef48-487b-b162-1ce0b261dae0",
-    "type": "dataset",
-    "kg_type": [
-      "Dataset version"
-    ],
-    "name": "Characterization of human hippocampal neurons and interneurons using single-cell RNA-seq (V1)",
-    "version": "V1",
-    "description": "The goal was to define the cellular heterogeneity in the human dentate gyrus (DG) and delineate this from the cellular architecture in the Cornu Ammonis (CA) region. Therefore, after isolation of NeunN-expressing nuclei from fresh-frozen hippocampal tissues (DG and CA), nuclei were used to generate single-cell transcriptomes using a commercial microwell-based assay. After library preparation and sequencing, the generated data were further processed and aligned against the reference genome. Gene expression matrixes are provided which can be further analyzed and overlaid with synaptic maps and organization, microanatomical and physiological data, and integrated for the generation of a human brain atlas.",
-    "new_in_this_version": "This is the first version of this dataset",
-    "accessibility": "under embargo",
-    "released_at": "2020-10-03",
-    "region": [
-      "dentate gyrus of hippocampal formation",
-      "CA1 field of hippocampus",
-      "CA2 field of hippocampus",
-      "CA3 field of hippocampus"
-    ],
-    "species": [
-      "Homo sapiens"
-    ],
-    "keywords": [
-      "BD Rhapsody Single-Cell Analysis System",
-      "Cornu Ammonis",
-      "NeuN"
-    ],
-    "experimental_approach": [
-      "transcriptomics"
-    ],
-    "techniques": [
-      "single cell RNA sequencing"
-    ],
-    "preparation": [
-      "ex vivo"
-    ],
-    "study_targets": [
-      "interneuron",
-      "neuron",
-      "brain"
-    ],
-    "custodians": [
-      "Beyer, M."
-    ],
-    "contributors": [
-      "Warnat-Herresthal, S.",
-      "Varga, T.",
-      "Bourry, S.",
-      "Händler, K.",
-      "Weber, S.",
-      "Mühleisen, T. W.",
-      "Cichon, S.",
-      "Schultze, J. L.",
-      "Dietrich, D.",
-      "Remy, S.",
-      "Beyer, M."
-    ],
-    "projects": [],
-    "publications": [],
-    "doi": "10.25493/FN3Q-BC3",
-    "license": {
-      "label": "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
-    },
-    "data_descriptor": {
-      "label": "https://data-proxy.ebrains.eu/api/permalinks/972ff179-3d9e-4fd8-9ab3-8fb0fd1f9260",
-      "url": "https://data-proxy.ebrains.eu/api/permalinks/972ff179-3d9e-4fd8-9ab3-8fb0fd1f9260?inline=true"
-    },
-    "file_repository_id": null,
-    "page_link": "https://search.kg.ebrains.eu/instances/c36421b9-ef48-487b-b162-1ce0b261dae0",
-    "download_link": "https://doi.org/10.25493/FN3Q-BC3",
-    "identifiers": [
-      "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/c36421b9-ef48-487b-b162-1ce0b261dae0",
-      "https://kg.ebrains.eu/api/instances/c36421b9-ef48-487b-b162-1ce0b261dae0",
-      "https://doi.org/10.25493/FN3Q-BC3"
-    ],
-    "source": "EBRAINS"
-  },
-  {
     "source_id": "ebrains-07554ebd-95a2-46f0-8065-d961d56ce098",
     "id": "07554ebd-95a2-46f0-8065-d961d56ce098",
     "type": "dataset",
@@ -5807,74 +5729,6 @@
     "source": "EBRAINS"
   },
   {
-    "source_id": "ebrains-8f64dbb4-6ced-4883-a97b-e64cd8eb3aa5",
-    "id": "8f64dbb4-6ced-4883-a97b-e64cd8eb3aa5",
-    "type": "dataset",
-    "kg_type": [
-      "Dataset version"
-    ],
-    "name": "NLG3KO mice exhibit deficits in social behavior (v1)",
-    "version": "v1",
-    "description": "Autism spectrum disorders (ASDs) comprise a heterogeneous group of neuro-developmental abnormalities with a strong genetic component, characterized by deficits in verbal and non-verbal communication, impaired social interactions, and stereotyped behaviors. In a small percentage of cases, ASDs are associated with alterations of genes involved in synaptic function. Among  these, relatively frequent are mutations/deletions of genes encoding for neuroligins (NLGs). NLGs are postsynaptic adhesion molecules that,  interacting with their presynaptic partners neurexins, ensure the cross talk between pre- and postsynaptic specializations and synaptic stabilization, a condition needed for maintaining a proper excitatory/inhibitory balance within local neuronal circuits.\nWe have focused on mice lacking NLG3 (NLG3 knock-out mice), animal models of a non-syndromic form of autism, which exhibit deficits in social behavior reminiscent of those found in ASDs.\nData obtained in our experiments can be used by researchers to understand social deficits induced by lack of Neuroligin 3 protein.",
-    "new_in_this_version": null,
-    "accessibility": "free access",
-    "released_at": "2020-04-01",
-    "region": [],
-    "species": [
-      "Mus musculus"
-    ],
-    "keywords": [
-      "Hippocampus",
-      "sociability",
-      "social memory"
-    ],
-    "experimental_approach": [
-      "behavior"
-    ],
-    "techniques": [
-      "video tracking"
-    ],
-    "preparation": [
-      "in vivo"
-    ],
-    "study_targets": [
-      "autism spectrum disorder"
-    ],
-    "custodians": [
-      "Cherubini, E."
-    ],
-    "contributors": [
-      "Pimpinella, D.",
-      "Marchetti, C.",
-      "Cherubini, E.",
-      "Griguoli, M."
-    ],
-    "projects": [
-      "Social Behavior and Hippocampal Oscillations"
-    ],
-    "publications": [
-      "Modi, B., Pimpinella, D., Pazienti, A., Zacchi, P., Cherubini, E., & Griguoli, M. (2019). Possible Implication of the CA2 Hippocampal Circuit in Social Cognition Deficits Observed in the Neuroligin 3 Knock-Out Mouse, a Non-Syndromic Animal Model of Autism. Frontiers in Psychiatry, 10. https://doi.org/10.3389/fpsyt.2019.00513\n[DOI: 10.3389/fpsyt.2019.00513]\n[DOI: 10.3389/fpsyt.2019.00513]: https://doi.org/10.3389/fpsyt.2019.00513"
-    ],
-    "doi": "10.25493/9WBS-PK4",
-    "license": {
-      "label": "Creative Commons Attribution Non Commercial No Derivatives 4.0 International",
-      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode"
-    },
-    "data_descriptor": {
-      "label": "BehaviorRodent_data-descriptor.pdf",
-      "url": "https://data-proxy.ebrains.eu/api/v1/buckets/p63ea6-hbp-d00026_BehaviorRodent_pub/BehaviorRodent_data-descriptor.pdf?inline=true"
-    },
-    "file_repository_id": "96e7c21f-a191-4268-975f-735d33954151",
-    "page_link": "https://search.kg.ebrains.eu/instances/8f64dbb4-6ced-4883-a97b-e64cd8eb3aa5",
-    "download_link": "https://doi.org/10.25493/9WBS-PK4",
-    "identifiers": [
-      "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/8f64dbb4-6ced-4883-a97b-e64cd8eb3aa5",
-      "https://kg.ebrains.eu/api/instances/8f64dbb4-6ced-4883-a97b-e64cd8eb3aa5",
-      "https://doi.org/10.25493/9WBS-PK4"
-    ],
-    "source": "EBRAINS"
-  },
-  {
     "source_id": "ebrains-09f0d6e2-b492-41b0-bba4-37ad9e54de27",
     "id": "09f0d6e2-b492-41b0-bba4-37ad9e54de27",
     "type": "dataset",
@@ -5944,6 +5798,84 @@
     "page_link": "https://search.kg.ebrains.eu/instances/09f0d6e2-b492-41b0-bba4-37ad9e54de27",
     "download_link": null,
     "identifiers": null,
+    "source": "EBRAINS"
+  },
+  {
+    "source_id": "ebrains-c36421b9-ef48-487b-b162-1ce0b261dae0",
+    "id": "c36421b9-ef48-487b-b162-1ce0b261dae0",
+    "type": "dataset",
+    "kg_type": [
+      "Dataset version"
+    ],
+    "name": "Characterization of human hippocampal neurons and interneurons using single-cell RNA-seq (V1)",
+    "version": "V1",
+    "description": "The goal was to define the cellular heterogeneity in the human dentate gyrus (DG) and delineate this from the cellular architecture in the Cornu Ammonis (CA) region. Therefore, after isolation of NeunN-expressing nuclei from fresh-frozen hippocampal tissues (DG and CA), nuclei were used to generate single-cell transcriptomes using a commercial microwell-based assay. After library preparation and sequencing, the generated data were further processed and aligned against the reference genome. Gene expression matrixes are provided which can be further analyzed and overlaid with synaptic maps and organization, microanatomical and physiological data, and integrated for the generation of a human brain atlas.",
+    "new_in_this_version": "This is the first version of this dataset",
+    "accessibility": "under embargo",
+    "released_at": "2020-10-03",
+    "region": [
+      "dentate gyrus of hippocampal formation",
+      "CA1 field of hippocampus",
+      "CA2 field of hippocampus",
+      "CA3 field of hippocampus"
+    ],
+    "species": [
+      "Homo sapiens"
+    ],
+    "keywords": [
+      "BD Rhapsody Single-Cell Analysis System",
+      "Cornu Ammonis",
+      "NeuN"
+    ],
+    "experimental_approach": [
+      "transcriptomics"
+    ],
+    "techniques": [
+      "single cell RNA sequencing"
+    ],
+    "preparation": [
+      "ex vivo"
+    ],
+    "study_targets": [
+      "interneuron",
+      "neuron",
+      "brain"
+    ],
+    "custodians": [
+      "Beyer, M."
+    ],
+    "contributors": [
+      "Warnat-Herresthal, S.",
+      "Varga, T.",
+      "Bourry, S.",
+      "Händler, K.",
+      "Weber, S.",
+      "Mühleisen, T. W.",
+      "Cichon, S.",
+      "Schultze, J. L.",
+      "Dietrich, D.",
+      "Remy, S.",
+      "Beyer, M."
+    ],
+    "projects": [],
+    "publications": [],
+    "doi": "10.25493/FN3Q-BC3",
+    "license": {
+      "label": "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
+    },
+    "data_descriptor": {
+      "label": "https://data-proxy.ebrains.eu/api/permalinks/972ff179-3d9e-4fd8-9ab3-8fb0fd1f9260",
+      "url": "https://data-proxy.ebrains.eu/api/permalinks/972ff179-3d9e-4fd8-9ab3-8fb0fd1f9260?inline=true"
+    },
+    "file_repository_id": null,
+    "page_link": "https://search.kg.ebrains.eu/instances/c36421b9-ef48-487b-b162-1ce0b261dae0",
+    "download_link": "https://doi.org/10.25493/FN3Q-BC3",
+    "identifiers": [
+      "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/c36421b9-ef48-487b-b162-1ce0b261dae0",
+      "https://kg.ebrains.eu/api/instances/c36421b9-ef48-487b-b162-1ce0b261dae0",
+      "https://doi.org/10.25493/FN3Q-BC3"
+    ],
     "source": "EBRAINS"
   },
   {
@@ -6169,6 +6101,138 @@
     "source": "EBRAINS"
   },
   {
+    "source_id": "ebrains-8f64dbb4-6ced-4883-a97b-e64cd8eb3aa5",
+    "id": "8f64dbb4-6ced-4883-a97b-e64cd8eb3aa5",
+    "type": "dataset",
+    "kg_type": [
+      "Dataset version"
+    ],
+    "name": "NLG3KO mice exhibit deficits in social behavior (v1)",
+    "version": "v1",
+    "description": "Autism spectrum disorders (ASDs) comprise a heterogeneous group of neuro-developmental abnormalities with a strong genetic component, characterized by deficits in verbal and non-verbal communication, impaired social interactions, and stereotyped behaviors. In a small percentage of cases, ASDs are associated with alterations of genes involved in synaptic function. Among  these, relatively frequent are mutations/deletions of genes encoding for neuroligins (NLGs). NLGs are postsynaptic adhesion molecules that,  interacting with their presynaptic partners neurexins, ensure the cross talk between pre- and postsynaptic specializations and synaptic stabilization, a condition needed for maintaining a proper excitatory/inhibitory balance within local neuronal circuits.\nWe have focused on mice lacking NLG3 (NLG3 knock-out mice), animal models of a non-syndromic form of autism, which exhibit deficits in social behavior reminiscent of those found in ASDs.\nData obtained in our experiments can be used by researchers to understand social deficits induced by lack of Neuroligin 3 protein.",
+    "new_in_this_version": null,
+    "accessibility": "free access",
+    "released_at": "2020-04-01",
+    "region": [],
+    "species": [
+      "Mus musculus"
+    ],
+    "keywords": [
+      "Hippocampus",
+      "sociability",
+      "social memory"
+    ],
+    "experimental_approach": [
+      "behavior"
+    ],
+    "techniques": [
+      "video tracking"
+    ],
+    "preparation": [
+      "in vivo"
+    ],
+    "study_targets": [
+      "autism spectrum disorder"
+    ],
+    "custodians": [
+      "Cherubini, E."
+    ],
+    "contributors": [
+      "Pimpinella, D.",
+      "Marchetti, C.",
+      "Cherubini, E.",
+      "Griguoli, M."
+    ],
+    "projects": [
+      "Social Behavior and Hippocampal Oscillations"
+    ],
+    "publications": [
+      "Modi, B., Pimpinella, D., Pazienti, A., Zacchi, P., Cherubini, E., & Griguoli, M. (2019). Possible Implication of the CA2 Hippocampal Circuit in Social Cognition Deficits Observed in the Neuroligin 3 Knock-Out Mouse, a Non-Syndromic Animal Model of Autism. Frontiers in Psychiatry, 10. https://doi.org/10.3389/fpsyt.2019.00513\n[DOI: 10.3389/fpsyt.2019.00513]\n[DOI: 10.3389/fpsyt.2019.00513]: https://doi.org/10.3389/fpsyt.2019.00513"
+    ],
+    "doi": "10.25493/9WBS-PK4",
+    "license": {
+      "label": "Creative Commons Attribution Non Commercial No Derivatives 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode"
+    },
+    "data_descriptor": {
+      "label": "BehaviorRodent_data-descriptor.pdf",
+      "url": "https://data-proxy.ebrains.eu/api/v1/buckets/p63ea6-hbp-d00026_BehaviorRodent_pub/BehaviorRodent_data-descriptor.pdf?inline=true"
+    },
+    "file_repository_id": "96e7c21f-a191-4268-975f-735d33954151",
+    "page_link": "https://search.kg.ebrains.eu/instances/8f64dbb4-6ced-4883-a97b-e64cd8eb3aa5",
+    "download_link": "https://doi.org/10.25493/9WBS-PK4",
+    "identifiers": [
+      "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/8f64dbb4-6ced-4883-a97b-e64cd8eb3aa5",
+      "https://kg.ebrains.eu/api/instances/8f64dbb4-6ced-4883-a97b-e64cd8eb3aa5",
+      "https://doi.org/10.25493/9WBS-PK4"
+    ],
+    "source": "EBRAINS"
+  },
+  {
+    "source_id": "ebrains-5f58ec49-8e36-456d-818d-97097923d101",
+    "id": "5f58ec49-8e36-456d-818d-97097923d101",
+    "type": "dataset",
+    "kg_type": [
+      "Dataset version"
+    ],
+    "name": "Electrophysiological characterization of sharp-wave ripple oscillations and associated cellular activities in hippocampal slices from Scn1a+/- mice (v1)",
+    "version": "v1",
+    "description": "The data was obtained from hippocampal area CA1 in acute hippocampal slices from transgenic _Scn1a<sup>+/-</sup>_ mice and wild type littermates. The dataset consists of field potential recordings, simultaneous field and somatic whole cell patch clamp recordings from either fast-spiking parvalbumin-expressing cells or from pyramidal cells, only somatic recordings, and axonal whole cell patch clamp recordings. Data was collected for two age groups, juvenile mice (age range postnatal days 19-23) before the critical period of high mortality of the _Scn1a<sup>+/-</sup>_ genotype, and young adult mice (age range postnatal days 28-37) surviving past the critical period. Accordingly, the data is organised into four different groups throughout the dataset. Field potential recordings were used to quantify sharp wave ripple oscillation activity and to relate ripple oscillations to synaptic and action potential activity recorded from individual cells in the temporal domain. Somatic recordings were used to quantify the amplitude of synaptic currents and to study action potential timing and waveform. Axon recordings were used to quantify action potential waveforms only. The data can be reused to analyse the interplay between field and (sub-)cellular activity of different cell types in the hippocampus.",
+    "new_in_this_version": "This is the first version of this dataset. It contains 193 recordings from 186 subjects. Note: the age categories of subjects in the EBRAINS KG are defined according to openMINDS, which is different from how age categories are defined in the dataset. Mice referred to as juvenile in the dataset are labeled as infant in the KG, mice referred to as young adult in the dataset are labeled as juvenile in the KG.",
+    "accessibility": "free access",
+    "released_at": "2026-06-24",
+    "region": [],
+    "species": [
+      "Mus musculus"
+    ],
+    "keywords": [
+      "Dravet syndrome",
+      "epilepsy model",
+      "sharp-wave ripples"
+    ],
+    "experimental_approach": [
+      "electrophysiology"
+    ],
+    "techniques": [
+      "extracellular electrophysiology",
+      "whole cell patch clamp"
+    ],
+    "preparation": [
+      "in vitro"
+    ],
+    "study_targets": [
+      "Rodentia",
+      "hippocampus CA1 pyramidal neuron",
+      "parvalbumin expressing neuron"
+    ],
+    "custodians": [
+      "Roth, F. C."
+    ],
+    "contributors": [
+      "Lascorz, R.",
+      "Roth, F. C."
+    ],
+    "projects": [],
+    "publications": [],
+    "doi": "10.25493/YEDC-A5S",
+    "license": {
+      "label": "Creative Commons Attribution Non Commercial 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/legalcode"
+    },
+    "data_descriptor": {
+      "label": "https://data-proxy.ebrains.eu/api/permalinks/e0ae6279-1bc1-4d00-8876-c22c19b0a586",
+      "url": "https://data-proxy.ebrains.eu/api/permalinks/e0ae6279-1bc1-4d00-8876-c22c19b0a586?inline=true"
+    },
+    "file_repository_id": "73bb3935-b4bb-4221-8449-a3bd3a838e9a",
+    "page_link": "https://search.kg.ebrains.eu/instances/5f58ec49-8e36-456d-818d-97097923d101",
+    "download_link": "https://doi.org/10.25493/YEDC-A5S",
+    "identifiers": [
+      "https://kg.ebrains.eu/api/instances/5f58ec49-8e36-456d-818d-97097923d101",
+      "https://doi.org/10.25493/YEDC-A5S"
+    ],
+    "source": "EBRAINS"
+  },
+  {
     "source_id": "ebrains-87a63af5-06ac-4fec-89e0-b7f1a9d6c192",
     "id": "87a63af5-06ac-4fec-89e0-b7f1a9d6c192",
     "type": "dataset",
@@ -6239,70 +6303,6 @@
       "https://kg.ebrains.eu/api/instances/87a63af5-06ac-4fec-89e0-b7f1a9d6c192",
       "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/87a63af5-06ac-4fec-89e0-b7f1a9d6c192",
       "https://doi.org/10.25493/2WE9-RYF"
-    ],
-    "source": "EBRAINS"
-  },
-  {
-    "source_id": "ebrains-5f58ec49-8e36-456d-818d-97097923d101",
-    "id": "5f58ec49-8e36-456d-818d-97097923d101",
-    "type": "dataset",
-    "kg_type": [
-      "Dataset version"
-    ],
-    "name": "Electrophysiological characterization of sharp-wave ripple oscillations and associated cellular activities in hippocampal slices from Scn1a+/- mice (v1)",
-    "version": "v1",
-    "description": "The data was obtained from hippocampal area CA1 in acute hippocampal slices from transgenic _Scn1a<sup>+/-</sup>_ mice and wild type littermates. The dataset consists of field potential recordings, simultaneous field and somatic whole cell patch clamp recordings from either fast-spiking parvalbumin-expressing cells or from pyramidal cells, only somatic recordings, and axonal whole cell patch clamp recordings. Data was collected for two age groups, juvenile mice (age range postnatal days 19-23) before the critical period of high mortality of the _Scn1a<sup>+/-</sup>_ genotype, and young adult mice (age range postnatal days 28-37) surviving past the critical period. Accordingly, the data is organised into four different groups throughout the dataset. Field potential recordings were used to quantify sharp wave ripple oscillation activity and to relate ripple oscillations to synaptic and action potential activity recorded from individual cells in the temporal domain. Somatic recordings were used to quantify the amplitude of synaptic currents and to study action potential timing and waveform. Axon recordings were used to quantify action potential waveforms only. The data can be reused to analyse the interplay between field and (sub-)cellular activity of different cell types in the hippocampus.",
-    "new_in_this_version": "This is the first version of this dataset. It contains 193 recordings from 186 subjects. Note: the age categories of subjects in the EBRAINS KG are defined according to openMINDS, which is different from how age categories are defined in the dataset. Mice referred to as juvenile in the dataset are labeled as infant in the KG, mice referred to as young adult in the dataset are labeled as juvenile in the KG.",
-    "accessibility": "free access",
-    "released_at": "2026-06-24",
-    "region": [],
-    "species": [
-      "Mus musculus"
-    ],
-    "keywords": [
-      "Dravet syndrome",
-      "epilepsy model",
-      "sharp-wave ripples"
-    ],
-    "experimental_approach": [
-      "electrophysiology"
-    ],
-    "techniques": [
-      "extracellular electrophysiology",
-      "whole cell patch clamp"
-    ],
-    "preparation": [
-      "in vitro"
-    ],
-    "study_targets": [
-      "Rodentia",
-      "hippocampus CA1 pyramidal neuron",
-      "parvalbumin expressing neuron"
-    ],
-    "custodians": [
-      "Roth, F. C."
-    ],
-    "contributors": [
-      "Lascorz, R.",
-      "Roth, F. C."
-    ],
-    "projects": [],
-    "publications": [],
-    "doi": "10.25493/YEDC-A5S",
-    "license": {
-      "label": "Creative Commons Attribution Non Commercial 4.0 International",
-      "url": "https://creativecommons.org/licenses/by-nc/4.0/legalcode"
-    },
-    "data_descriptor": {
-      "label": "https://data-proxy.ebrains.eu/api/permalinks/e0ae6279-1bc1-4d00-8876-c22c19b0a586",
-      "url": "https://data-proxy.ebrains.eu/api/permalinks/e0ae6279-1bc1-4d00-8876-c22c19b0a586?inline=true"
-    },
-    "file_repository_id": "73bb3935-b4bb-4221-8449-a3bd3a838e9a",
-    "page_link": "https://search.kg.ebrains.eu/instances/5f58ec49-8e36-456d-818d-97097923d101",
-    "download_link": "https://doi.org/10.25493/YEDC-A5S",
-    "identifiers": [
-      "https://kg.ebrains.eu/api/instances/5f58ec49-8e36-456d-818d-97097923d101",
-      "https://doi.org/10.25493/YEDC-A5S"
     ],
     "source": "EBRAINS"
   },
@@ -6380,78 +6380,6 @@
       "https://kg.ebrains.eu/api/instances/7269d1a2-c7ad-4745-972c-10dbf5a022b7",
       "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/7269d1a2-c7ad-4745-972c-10dbf5a022b7",
       "https://doi.org/10.25493/77Z6-C2"
-    ],
-    "source": "EBRAINS"
-  },
-  {
-    "source_id": "ebrains-8f36d73a-befc-4aa5-b501-fc546e723f30",
-    "id": "8f36d73a-befc-4aa5-b501-fc546e723f30",
-    "type": "dataset",
-    "kg_type": [
-      "Dataset version"
-    ],
-    "name": "Longitudinal imaging and LFP data from visPOR across learning, with offline manipulation of neural activity in parvalbumin expressing neurons (v1)",
-    "version": "v1",
-    "description": "This dataset contains behavioural and imaging data from two-photon Ca2+ imaging and LFP neurophysiological recordings related to mechanisms of learning and memory consolidation. Neural activity of 13 adult PV-Cre male mice was recorded across training for 10 sessions (days) from naive to expert performance. Each session consisted of baseline, training and post-training rest recordings. In addition, 8 mice were only used for behaviour. Two groups of mice were used, expressing either DIO-hM4Di-mCherry or inert Flex-mRuby3 bilaterally in visPOR by local virus injections. Each session consisted of 6 single runs. The mice were injected with 5 mg/kg Clozapine-N-Oxide (CNO) between the end of run 3 and the beginning of run 9. In between these runs the animals could consume a high-calorie milkshake ad-libitum for 30 minutes. In mice used in imaging and LFP, CNO injections were done in the odd sessions for each mouse. On even days, saline was injected. In mice only used for behaviour the odd/even CNO injections were randomized between individuals. LFP was only recorded in runs 9 and 10. Data of all 6 daily runs are included in this dataset, including the behavior recordings from imaging mice. These recordings can be used to further analyse the contribution of parvalbumin-expressing interneurons in learning and during spontaneous cortical activity before and after training.",
-    "new_in_this_version": "This first dataset version contains an overview of the behavioural data from 9 mice, in addition to raw behavioural data and two-photon Ca2+ imaging and LFP recordings of 13 mice, expressing either Flex-mRuby3 or DIO-hM4Di-mCherry bilaterally in visPOR. Neural activity in each mouse was tracked across 10 sessions (days).",
-    "accessibility": "free access",
-    "released_at": "2025-03-10",
-    "region": [],
-    "species": [
-      "Mus musculus"
-    ],
-    "keywords": [
-      "CA1 field of hippocampus",
-      "postrhinal cortex"
-    ],
-    "experimental_approach": [
-      "cell population imaging",
-      "behavior",
-      "electrophysiology"
-    ],
-    "techniques": [
-      "extracellular electrophysiology",
-      "two-photon fluorescence microscopy"
-    ],
-    "preparation": [
-      "in vivo"
-    ],
-    "study_targets": [
-      "parvalbumin expressing neuron"
-    ],
-    "custodians": [
-      "Fyhn, M."
-    ],
-    "contributors": [
-      "Lensjø, K.",
-      "Nymoen Nystuen, I.",
-      "Rogge, F.",
-      "Shurnayte, I.",
-      "Grødem, S.",
-      "Tøndel, K.",
-      "Hafting, T.",
-      "Andermann, M.",
-      "Fyhn, M."
-    ],
-    "projects": [],
-    "publications": [
-      "Lensjø, K. K., Nystuen, I. N., Rogge, F. S., Tøndel, K., Sugden, A., Shurnayte, I., Grødem, S., Malthe-Sørenssen, A., Hafting, T., Andermann, M. L., & Fyhn, M. (2024). Cortical Reactivations Modulated by Local Inhibitory Circuits Mediate Memory Consolidation. https://doi.org/10.1101/2024.10.28.620563\n[DOI: 10.1101/2024.10.28.620563]\n[DOI: 10.1101/2024.10.28.620563]: https://doi.org/10.1101/2024.10.28.620563"
-    ],
-    "doi": "10.25493/6B00-3N8",
-    "license": {
-      "label": "Creative Commons Attribution 4.0 International",
-      "url": "https://creativecommons.org/licenses/by/4.0/legalcode"
-    },
-    "data_descriptor": {
-      "label": "https://data-proxy.ebrains.eu/api/permalinks/48c75eb3-6dce-4498-862f-35126e534a66",
-      "url": "https://data-proxy.ebrains.eu/api/permalinks/48c75eb3-6dce-4498-862f-35126e534a66?inline=true"
-    },
-    "file_repository_id": "598fab88-0622-4b11-98b9-e34df48f701b",
-    "page_link": "https://search.kg.ebrains.eu/instances/8f36d73a-befc-4aa5-b501-fc546e723f30",
-    "download_link": "https://doi.org/10.25493/6B00-3N8",
-    "identifiers": [
-      "https://kg.ebrains.eu/api/instances/8f36d73a-befc-4aa5-b501-fc546e723f30",
-      "https://doi.org/10.25493/6B00-3N8"
     ],
     "source": "EBRAINS"
   },
@@ -6602,88 +6530,74 @@
     "source": "EBRAINS"
   },
   {
-    "source_id": "ebrains-b8100148-b5d2-4d3d-98cd-8d6a6b19d653",
-    "id": "b8100148-b5d2-4d3d-98cd-8d6a6b19d653",
+    "source_id": "ebrains-8f36d73a-befc-4aa5-b501-fc546e723f30",
+    "id": "8f36d73a-befc-4aa5-b501-fc546e723f30",
     "type": "dataset",
     "kg_type": [
       "Dataset version"
     ],
-    "name": "3D reconstructions of pyramidal cells in human hippocampal CA1 region (v1)",
+    "name": "Longitudinal imaging and LFP data from visPOR across learning, with offline manipulation of neural activity in parvalbumin expressing neurons (v1)",
     "version": "v1",
-    "description": "3D reconstructions of pyramidal cells in the human hippocampal CA1 region using Neurolucida software from 3D confocal stack of images.",
-    "new_in_this_version": null,
+    "description": "This dataset contains behavioural and imaging data from two-photon Ca2+ imaging and LFP neurophysiological recordings related to mechanisms of learning and memory consolidation. Neural activity of 13 adult PV-Cre male mice was recorded across training for 10 sessions (days) from naive to expert performance. Each session consisted of baseline, training and post-training rest recordings. In addition, 8 mice were only used for behaviour. Two groups of mice were used, expressing either DIO-hM4Di-mCherry or inert Flex-mRuby3 bilaterally in visPOR by local virus injections. Each session consisted of 6 single runs. The mice were injected with 5 mg/kg Clozapine-N-Oxide (CNO) between the end of run 3 and the beginning of run 9. In between these runs the animals could consume a high-calorie milkshake ad-libitum for 30 minutes. In mice used in imaging and LFP, CNO injections were done in the odd sessions for each mouse. On even days, saline was injected. In mice only used for behaviour the odd/even CNO injections were randomized between individuals. LFP was only recorded in runs 9 and 10. Data of all 6 daily runs are included in this dataset, including the behavior recordings from imaging mice. These recordings can be used to further analyse the contribution of parvalbumin-expressing interneurons in learning and during spontaneous cortical activity before and after training.",
+    "new_in_this_version": "This first dataset version contains an overview of the behavioural data from 9 mice, in addition to raw behavioural data and two-photon Ca2+ imaging and LFP recordings of 13 mice, expressing either Flex-mRuby3 or DIO-hM4Di-mCherry bilaterally in visPOR. Neural activity in each mouse was tracked across 10 sessions (days).",
     "accessibility": "free access",
-    "released_at": "2019-08-08",
-    "region": [
-      "CA1 field of hippocampus"
-    ],
+    "released_at": "2025-03-10",
+    "region": [],
     "species": [
-      "Homo sapiens"
+      "Mus musculus"
     ],
     "keywords": [
-      "Lucifer yellow",
-      "NEUROLUCIDA"
+      "CA1 field of hippocampus",
+      "postrhinal cortex"
     ],
     "experimental_approach": [
-      "anatomy",
-      "microscopy",
-      "histology",
-      "cell morphology"
+      "cell population imaging",
+      "behavior",
+      "electrophysiology"
     ],
     "techniques": [
-      "confocal microscopy",
-      "secondary antibody staining",
-      "fixation technique",
-      "immunohistochemistry",
-      "organ extraction",
-      "primary antibody staining",
-      "vibratome sectioning",
-      "DAPi staining",
-      "intracellular injection",
-      "reconstruction technique"
+      "extracellular electrophysiology",
+      "two-photon fluorescence microscopy"
     ],
     "preparation": [
-      "ex vivo"
+      "in vivo"
     ],
     "study_targets": [
-      "pyramidal cell"
+      "parvalbumin expressing neuron"
     ],
     "custodians": [
-      "DeFelipe, J."
+      "Fyhn, M."
     ],
     "contributors": [
-      "Benavides-Piccione, R.",
-      "DeFelipe, J."
+      "Lensjø, K.",
+      "Nymoen Nystuen, I.",
+      "Rogge, F.",
+      "Shurnayte, I.",
+      "Grødem, S.",
+      "Tøndel, K.",
+      "Hafting, T.",
+      "Andermann, M.",
+      "Fyhn, M."
     ],
-    "projects": [
-      "3D reconstructions of pyramidal cells in human hippocampal CA1 region"
-    ],
+    "projects": [],
     "publications": [
-      "Barth, A. L., Burkhalter, A., Callaway, E. M., Connors, B. W., Cauli, B., DeFelipe, J., Feldmeyer, D., Freund, T., Kawaguchi, Y., Kisvarday, Z., Kubota, Y., McBain, C., Oberlaender, M., Rossier, J., Rudy, B., Staiger, J. F., Somogyi, P., Tamas, G., & Yuste, R. (2016). Comment on “Principles of connectivity among morphologically defined cell types in adult neocortex”. Science, 353(6304), 1108. https://doi.org/10.1126/science.aaf5663\n[DOI: 10.1126/science.aaf5663]\n[DOI: 10.1126/science.aaf5663]: https://doi.org/10.1126/science.aaf5663",
-      "Anton-Sanchez, L., Larrañaga, P., Benavides-Piccione, R., Fernaud-Espinosa, I., DeFelipe, J., & Bielza, C. (2017). Three-dimensional spatial modeling of spines along dendritic networks in human cortical pyramidal neurons. Plos One, 12(6), e0180400. https://doi.org/10.1371/journal.pone.0180400\n[DOI: 10.1371/journal.pone.0180400]\n[DOI: 10.1371/journal.pone.0180400]: https://doi.org/10.1371/journal.pone.0180400",
-      "Bosch, C., Masachs, N., Exposito-Alonso, D., Martínez, A., Teixeira, C. M., Fernaud, I., Pujadas, L., Ulloa, F., Comella, J. X., DeFelipe, J., Merchán-Pérez, A., & Soriano, E. (2016). Reelin Regulates the Maturation of Dendritic Spines, Synaptogenesis and Glial Ensheathment of Newborn Granule Cells. Cerebral Cortex, 26(11), 4282–4298. https://doi.org/10.1093/cercor/bhw216\n[DOI: 10.1093/cercor/bhw216]\n[DOI: 10.1093/cercor/bhw216]: https://doi.org/10.1093/cercor/bhw216",
-      "Gonzalez-Riano, C., Tapia-González, S., García, A., Muñoz, A., DeFelipe, J., & Barbas, C. (2017). Metabolomics and neuroanatomical evaluation of post-mortem changes in the hippocampus. Brain Structure and Function, 222(6), 2831–2853. https://doi.org/10.1007/s00429-017-1375-5\n[DOI: 10.1007/s00429-017-1375-5]\n[DOI: 10.1007/s00429-017-1375-5]: https://doi.org/10.1007/s00429-017-1375-5",
-      "Antón-Fernández, A., Aparicio-Torres, G., Tapia, S., DeFelipe, J., & Muñoz, A. (2017). Morphometric alterations of Golgi apparatus in Alzheimer’s disease are related to tau hyperphosphorylation. Neurobiology of Disease, 97, 11–23. https://doi.org/10.1016/j.nbd.2016.10.005\n[DOI: 10.1016/j.nbd.2016.10.005]\n[DOI: 10.1016/j.nbd.2016.10.005]: https://doi.org/10.1016/j.nbd.2016.10.005",
-      "Anton-Sanchez, L., Bielza, C., Benavides-Piccione, R., DeFelipe, J., & Larrañaga, P. (2016). Dendritic and Axonal Wiring Optimization of Cortical GABAergic Interneurons. Neuroinformatics, 14(4), 453–464. https://doi.org/10.1007/s12021-016-9309-6\n[DOI: 10.1007/s12021-016-9309-6]\n[DOI: 10.1007/s12021-016-9309-6]: https://doi.org/10.1007/s12021-016-9309-6",
-      "Eyal, G., Verhoog, M. B., Testa-Silva, G., Deitcher, Y., Lodder, J. C., Benavides-Piccione, R., Morales, J., DeFelipe, J., de Kock, C. P., Mansvelder, H. D., & Segev, I. (2016). Unique membrane properties and enhanced signal processing in human neocortical neurons. eLife, 5. CLOCKSS. https://doi.org/10.7554/elife.16553\n[DOI: 10.7554/eLife.16553]\n[DOI: 10.7554/eLife.16553]: https://doi.org/10.7554/eLife.16553",
-      "Fernandez-Gonzalez, P., Benavides-Piccione, R., Leguey, I., Bielza, C., Larrañaga, P., & DeFelipe, J. (2016). Dendritic-branching angles of pyramidal neurons of the human cerebral cortex. Brain Structure and Function, 222(4), 1847–1859. https://doi.org/10.1007/s00429-016-1311-0\n[DOI: 10.1007/s00429-016-1311-0]\n[DOI: 10.1007/s00429-016-1311-0]: https://doi.org/10.1007/s00429-016-1311-0"
+      "Lensjø, K. K., Nystuen, I. N., Rogge, F. S., Tøndel, K., Sugden, A., Shurnayte, I., Grødem, S., Malthe-Sørenssen, A., Hafting, T., Andermann, M. L., & Fyhn, M. (2024). Cortical Reactivations Modulated by Local Inhibitory Circuits Mediate Memory Consolidation. https://doi.org/10.1101/2024.10.28.620563\n[DOI: 10.1101/2024.10.28.620563]\n[DOI: 10.1101/2024.10.28.620563]: https://doi.org/10.1101/2024.10.28.620563"
     ],
-    "doi": "10.25493/4XWX-28U",
+    "doi": "10.25493/6B00-3N8",
     "license": {
-      "label": "Creative Commons Attribution Non Commercial 4.0 International",
-      "url": "https://creativecommons.org/licenses/by-nc/4.0/legalcode"
+      "label": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/legalcode"
     },
     "data_descriptor": {
-      "label": "EBRAINS-DataDescriptor_b8100148-b5d2-4d3d-98cd-8d6a6b19d653.pdf",
-      "url": "https://data-proxy.ebrains.eu/api/v1/buckets/p22717-hbp-d000958_3DReconstructionOfCellsInHumanCA1_pub/EBRAINS-DataDescriptor_b8100148-b5d2-4d3d-98cd-8d6a6b19d653.pdf?inline=true"
+      "label": "https://data-proxy.ebrains.eu/api/permalinks/48c75eb3-6dce-4498-862f-35126e534a66",
+      "url": "https://data-proxy.ebrains.eu/api/permalinks/48c75eb3-6dce-4498-862f-35126e534a66?inline=true"
     },
-    "file_repository_id": "8589198b-d122-410e-a6b4-92925d1ae623",
-    "page_link": "https://search.kg.ebrains.eu/instances/b8100148-b5d2-4d3d-98cd-8d6a6b19d653",
-    "download_link": "https://doi.org/10.25493/4XWX-28U",
+    "file_repository_id": "598fab88-0622-4b11-98b9-e34df48f701b",
+    "page_link": "https://search.kg.ebrains.eu/instances/8f36d73a-befc-4aa5-b501-fc546e723f30",
+    "download_link": "https://doi.org/10.25493/6B00-3N8",
     "identifiers": [
-      "https://kg.ebrains.eu/api/instances/b8100148-b5d2-4d3d-98cd-8d6a6b19d653",
-      "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/b8100148-b5d2-4d3d-98cd-8d6a6b19d653",
-      "https://doi.org/10.25493/4XWX-28U"
+      "https://kg.ebrains.eu/api/instances/8f36d73a-befc-4aa5-b501-fc546e723f30",
+      "https://doi.org/10.25493/6B00-3N8"
     ],
     "source": "EBRAINS"
   },
@@ -6757,74 +6671,6 @@
       "https://kg.ebrains.eu/api/instances/8f7f8576-a28c-4a79-b58e-7ad9b60db639",
       "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/8f7f8576-a28c-4a79-b58e-7ad9b60db639",
       "https://doi.org/10.25493/WJJG-ZMM"
-    ],
-    "source": "EBRAINS"
-  },
-  {
-    "source_id": "ebrains-717242ad-58fc-4c3a-a19a-0f68d4bbfd16",
-    "id": "717242ad-58fc-4c3a-a19a-0f68d4bbfd16",
-    "type": "dataset",
-    "kg_type": [
-      "Dataset version"
-    ],
-    "name": "Patch-clamp electrophysiological characterization of neurons in human dentate gyrus (V1)",
-    "version": "V1",
-    "description": "The dentate gyrus (DG) is a substructure within the hippocampal formation that is crucial to memory processing through its cell types and projections. However, much less is known about the correlation between these characteristics and genetic expression. Together with our partners, we aimed at characterizing genetic expression in human and murine DG. For the first phase of this project, we performed experiments in a total of 9 brain samples, deriving 40 usable cells that were recorded using patch-clamp (whole-cell, current-clamp), 26 of which had their cytoplasm collected for further analysis. This preliminary study showed that we have the technical ability to perform patch-seq at a possible rate of success of around 80%, since 21/26 cells that had their cytoplasm collected contained enough detectable RNA content to suggest further sequencing was possible. The data we are sharing represents the patch-clamp experiments performed during this first stage of the project. It includes the recordings of 40 cells from human brain tissue which underwent our full characterization protocol.",
-    "new_in_this_version": "This is the first version of this dataset.",
-    "accessibility": "controlled access",
-    "released_at": "2020-10-03",
-    "region": [
-      "dentate gyrus of hippocampal formation"
-    ],
-    "species": [
-      "Homo sapiens"
-    ],
-    "keywords": [
-      "cytoplasm",
-      "epilepsy",
-      "selective amygdala-hippocampus excision"
-    ],
-    "experimental_approach": [
-      "electrophysiology",
-      "histology"
-    ],
-    "techniques": [
-      "whole cell patch clamp",
-      "current clamp"
-    ],
-    "preparation": [
-      "ex vivo"
-    ],
-    "study_targets": [
-      "brain"
-    ],
-    "custodians": [
-      "Remy, S."
-    ],
-    "contributors": [
-      "Pupe, S.",
-      "Dalügge, D.",
-      "Kaneko, H.",
-      "Remy, S."
-    ],
-    "projects": [],
-    "publications": [],
-    "doi": "10.25493/BDT0-WKG",
-    "license": {
-      "label": "Creative Commons Attribution 4.0 International",
-      "url": "https://creativecommons.org/licenses/by/4.0/legalcode"
-    },
-    "data_descriptor": {
-      "label": "https://object.cscs.ch/v1/AUTH_63ea6845b1d34ad7a43c8158d9572867/00000_Data-Descriptors_pub/hbp-d002324_patch-clamp-human_data-descriptor.pdf",
-      "url": "https://object.cscs.ch/v1/AUTH_63ea6845b1d34ad7a43c8158d9572867/00000_Data-Descriptors_pub/hbp-d002324_patch-clamp-human_data-descriptor.pdf"
-    },
-    "file_repository_id": null,
-    "page_link": "https://search.kg.ebrains.eu/instances/717242ad-58fc-4c3a-a19a-0f68d4bbfd16",
-    "download_link": "https://doi.org/10.25493/BDT0-WKG",
-    "identifiers": [
-      "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/717242ad-58fc-4c3a-a19a-0f68d4bbfd16",
-      "https://kg.ebrains.eu/api/instances/717242ad-58fc-4c3a-a19a-0f68d4bbfd16",
-      "https://doi.org/10.25493/BDT0-WKG"
     ],
     "source": "EBRAINS"
   },
@@ -6976,6 +6822,92 @@
     "source": "EBRAINS"
   },
   {
+    "source_id": "ebrains-b8100148-b5d2-4d3d-98cd-8d6a6b19d653",
+    "id": "b8100148-b5d2-4d3d-98cd-8d6a6b19d653",
+    "type": "dataset",
+    "kg_type": [
+      "Dataset version"
+    ],
+    "name": "3D reconstructions of pyramidal cells in human hippocampal CA1 region (v1)",
+    "version": "v1",
+    "description": "3D reconstructions of pyramidal cells in the human hippocampal CA1 region using Neurolucida software from 3D confocal stack of images.",
+    "new_in_this_version": null,
+    "accessibility": "free access",
+    "released_at": "2019-08-08",
+    "region": [
+      "CA1 field of hippocampus"
+    ],
+    "species": [
+      "Homo sapiens"
+    ],
+    "keywords": [
+      "Lucifer yellow",
+      "NEUROLUCIDA"
+    ],
+    "experimental_approach": [
+      "anatomy",
+      "microscopy",
+      "histology",
+      "cell morphology"
+    ],
+    "techniques": [
+      "confocal microscopy",
+      "secondary antibody staining",
+      "fixation technique",
+      "immunohistochemistry",
+      "organ extraction",
+      "primary antibody staining",
+      "vibratome sectioning",
+      "DAPi staining",
+      "intracellular injection",
+      "reconstruction technique"
+    ],
+    "preparation": [
+      "ex vivo"
+    ],
+    "study_targets": [
+      "pyramidal cell"
+    ],
+    "custodians": [
+      "DeFelipe, J."
+    ],
+    "contributors": [
+      "Benavides-Piccione, R.",
+      "DeFelipe, J."
+    ],
+    "projects": [
+      "3D reconstructions of pyramidal cells in human hippocampal CA1 region"
+    ],
+    "publications": [
+      "Barth, A. L., Burkhalter, A., Callaway, E. M., Connors, B. W., Cauli, B., DeFelipe, J., Feldmeyer, D., Freund, T., Kawaguchi, Y., Kisvarday, Z., Kubota, Y., McBain, C., Oberlaender, M., Rossier, J., Rudy, B., Staiger, J. F., Somogyi, P., Tamas, G., & Yuste, R. (2016). Comment on “Principles of connectivity among morphologically defined cell types in adult neocortex”. Science, 353(6304), 1108. https://doi.org/10.1126/science.aaf5663\n[DOI: 10.1126/science.aaf5663]\n[DOI: 10.1126/science.aaf5663]: https://doi.org/10.1126/science.aaf5663",
+      "Anton-Sanchez, L., Larrañaga, P., Benavides-Piccione, R., Fernaud-Espinosa, I., DeFelipe, J., & Bielza, C. (2017). Three-dimensional spatial modeling of spines along dendritic networks in human cortical pyramidal neurons. Plos One, 12(6), e0180400. https://doi.org/10.1371/journal.pone.0180400\n[DOI: 10.1371/journal.pone.0180400]\n[DOI: 10.1371/journal.pone.0180400]: https://doi.org/10.1371/journal.pone.0180400",
+      "Bosch, C., Masachs, N., Exposito-Alonso, D., Martínez, A., Teixeira, C. M., Fernaud, I., Pujadas, L., Ulloa, F., Comella, J. X., DeFelipe, J., Merchán-Pérez, A., & Soriano, E. (2016). Reelin Regulates the Maturation of Dendritic Spines, Synaptogenesis and Glial Ensheathment of Newborn Granule Cells. Cerebral Cortex, 26(11), 4282–4298. https://doi.org/10.1093/cercor/bhw216\n[DOI: 10.1093/cercor/bhw216]\n[DOI: 10.1093/cercor/bhw216]: https://doi.org/10.1093/cercor/bhw216",
+      "Gonzalez-Riano, C., Tapia-González, S., García, A., Muñoz, A., DeFelipe, J., & Barbas, C. (2017). Metabolomics and neuroanatomical evaluation of post-mortem changes in the hippocampus. Brain Structure and Function, 222(6), 2831–2853. https://doi.org/10.1007/s00429-017-1375-5\n[DOI: 10.1007/s00429-017-1375-5]\n[DOI: 10.1007/s00429-017-1375-5]: https://doi.org/10.1007/s00429-017-1375-5",
+      "Antón-Fernández, A., Aparicio-Torres, G., Tapia, S., DeFelipe, J., & Muñoz, A. (2017). Morphometric alterations of Golgi apparatus in Alzheimer’s disease are related to tau hyperphosphorylation. Neurobiology of Disease, 97, 11–23. https://doi.org/10.1016/j.nbd.2016.10.005\n[DOI: 10.1016/j.nbd.2016.10.005]\n[DOI: 10.1016/j.nbd.2016.10.005]: https://doi.org/10.1016/j.nbd.2016.10.005",
+      "Anton-Sanchez, L., Bielza, C., Benavides-Piccione, R., DeFelipe, J., & Larrañaga, P. (2016). Dendritic and Axonal Wiring Optimization of Cortical GABAergic Interneurons. Neuroinformatics, 14(4), 453–464. https://doi.org/10.1007/s12021-016-9309-6\n[DOI: 10.1007/s12021-016-9309-6]\n[DOI: 10.1007/s12021-016-9309-6]: https://doi.org/10.1007/s12021-016-9309-6",
+      "Eyal, G., Verhoog, M. B., Testa-Silva, G., Deitcher, Y., Lodder, J. C., Benavides-Piccione, R., Morales, J., DeFelipe, J., de Kock, C. P., Mansvelder, H. D., & Segev, I. (2016). Unique membrane properties and enhanced signal processing in human neocortical neurons. eLife, 5. CLOCKSS. https://doi.org/10.7554/elife.16553\n[DOI: 10.7554/eLife.16553]\n[DOI: 10.7554/eLife.16553]: https://doi.org/10.7554/eLife.16553",
+      "Fernandez-Gonzalez, P., Benavides-Piccione, R., Leguey, I., Bielza, C., Larrañaga, P., & DeFelipe, J. (2016). Dendritic-branching angles of pyramidal neurons of the human cerebral cortex. Brain Structure and Function, 222(4), 1847–1859. https://doi.org/10.1007/s00429-016-1311-0\n[DOI: 10.1007/s00429-016-1311-0]\n[DOI: 10.1007/s00429-016-1311-0]: https://doi.org/10.1007/s00429-016-1311-0"
+    ],
+    "doi": "10.25493/4XWX-28U",
+    "license": {
+      "label": "Creative Commons Attribution Non Commercial 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/legalcode"
+    },
+    "data_descriptor": {
+      "label": "EBRAINS-DataDescriptor_b8100148-b5d2-4d3d-98cd-8d6a6b19d653.pdf",
+      "url": "https://data-proxy.ebrains.eu/api/v1/buckets/p22717-hbp-d000958_3DReconstructionOfCellsInHumanCA1_pub/EBRAINS-DataDescriptor_b8100148-b5d2-4d3d-98cd-8d6a6b19d653.pdf?inline=true"
+    },
+    "file_repository_id": "8589198b-d122-410e-a6b4-92925d1ae623",
+    "page_link": "https://search.kg.ebrains.eu/instances/b8100148-b5d2-4d3d-98cd-8d6a6b19d653",
+    "download_link": "https://doi.org/10.25493/4XWX-28U",
+    "identifiers": [
+      "https://kg.ebrains.eu/api/instances/b8100148-b5d2-4d3d-98cd-8d6a6b19d653",
+      "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/b8100148-b5d2-4d3d-98cd-8d6a6b19d653",
+      "https://doi.org/10.25493/4XWX-28U"
+    ],
+    "source": "EBRAINS"
+  },
+  {
     "source_id": "ebrains-0a5b42ea-27a0-4eb3-81ff-e2da03f27296",
     "id": "0a5b42ea-27a0-4eb3-81ff-e2da03f27296",
     "type": "dataset",
@@ -7047,6 +6979,74 @@
       "https://kg.ebrains.eu/api/instances/0a5b42ea-27a0-4eb3-81ff-e2da03f27296",
       "9bb70415297a141fc298afe8874f7528",
       "https://doi.org/10.25493/JZS5-BC5"
+    ],
+    "source": "EBRAINS"
+  },
+  {
+    "source_id": "ebrains-717242ad-58fc-4c3a-a19a-0f68d4bbfd16",
+    "id": "717242ad-58fc-4c3a-a19a-0f68d4bbfd16",
+    "type": "dataset",
+    "kg_type": [
+      "Dataset version"
+    ],
+    "name": "Patch-clamp electrophysiological characterization of neurons in human dentate gyrus (V1)",
+    "version": "V1",
+    "description": "The dentate gyrus (DG) is a substructure within the hippocampal formation that is crucial to memory processing through its cell types and projections. However, much less is known about the correlation between these characteristics and genetic expression. Together with our partners, we aimed at characterizing genetic expression in human and murine DG. For the first phase of this project, we performed experiments in a total of 9 brain samples, deriving 40 usable cells that were recorded using patch-clamp (whole-cell, current-clamp), 26 of which had their cytoplasm collected for further analysis. This preliminary study showed that we have the technical ability to perform patch-seq at a possible rate of success of around 80%, since 21/26 cells that had their cytoplasm collected contained enough detectable RNA content to suggest further sequencing was possible. The data we are sharing represents the patch-clamp experiments performed during this first stage of the project. It includes the recordings of 40 cells from human brain tissue which underwent our full characterization protocol.",
+    "new_in_this_version": "This is the first version of this dataset.",
+    "accessibility": "controlled access",
+    "released_at": "2020-10-03",
+    "region": [
+      "dentate gyrus of hippocampal formation"
+    ],
+    "species": [
+      "Homo sapiens"
+    ],
+    "keywords": [
+      "cytoplasm",
+      "epilepsy",
+      "selective amygdala-hippocampus excision"
+    ],
+    "experimental_approach": [
+      "electrophysiology",
+      "histology"
+    ],
+    "techniques": [
+      "whole cell patch clamp",
+      "current clamp"
+    ],
+    "preparation": [
+      "ex vivo"
+    ],
+    "study_targets": [
+      "brain"
+    ],
+    "custodians": [
+      "Remy, S."
+    ],
+    "contributors": [
+      "Pupe, S.",
+      "Dalügge, D.",
+      "Kaneko, H.",
+      "Remy, S."
+    ],
+    "projects": [],
+    "publications": [],
+    "doi": "10.25493/BDT0-WKG",
+    "license": {
+      "label": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+    },
+    "data_descriptor": {
+      "label": "https://object.cscs.ch/v1/AUTH_63ea6845b1d34ad7a43c8158d9572867/00000_Data-Descriptors_pub/hbp-d002324_patch-clamp-human_data-descriptor.pdf",
+      "url": "https://object.cscs.ch/v1/AUTH_63ea6845b1d34ad7a43c8158d9572867/00000_Data-Descriptors_pub/hbp-d002324_patch-clamp-human_data-descriptor.pdf"
+    },
+    "file_repository_id": null,
+    "page_link": "https://search.kg.ebrains.eu/instances/717242ad-58fc-4c3a-a19a-0f68d4bbfd16",
+    "download_link": "https://doi.org/10.25493/BDT0-WKG",
+    "identifiers": [
+      "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/717242ad-58fc-4c3a-a19a-0f68d4bbfd16",
+      "https://kg.ebrains.eu/api/instances/717242ad-58fc-4c3a-a19a-0f68d4bbfd16",
+      "https://doi.org/10.25493/BDT0-WKG"
     ],
     "source": "EBRAINS"
   },
@@ -7184,68 +7184,76 @@
     "source": "EBRAINS"
   },
   {
-    "source_id": "ebrains-7246bb9d-5f8c-4281-a142-ab931f824f9c",
-    "id": "7246bb9d-5f8c-4281-a142-ab931f824f9c",
+    "source_id": "ebrains-df94bfcd-e9f7-4a93-9c15-baa8f933d7cb",
+    "id": "df94bfcd-e9f7-4a93-9c15-baa8f933d7cb",
     "type": "dataset",
     "kg_type": [
       "Dataset version"
     ],
-    "name": "Visual Tactile data collected by simulated WhiskEye robot for ViTa-SLAM study",
-    "version": null,
-    "description": "Visual tactile sensory data collected from a simulated instance of a WhiskEye robot during mobile exploration. This was used to demonstrate a multi-modal spatial navigation system developed as part of larger project task within the Human Brain Project called ViTa-SLAM (Visuo-Tactile Simultaneous Localization And Mapping).",
-    "new_in_this_version": null,
+    "name": "Diversity in neural firing dynamics supports both rigid and learned hippocampal sequences (0.261005.2101)",
+    "version": "0.261005.2101",
+    "description": "This data set is composed of eight bilateral silicon-probe multi-cellular electrophysiological recordings performed on four male Long-Evans rats in the Buzsáki lab at NYU. These recordings were performed to assess the effect of novel spatial learning on hippocampal CA1 neural firing and LFP patterns in naïve animals. Each session consisted of a long (~4 hour) PRE rest/sleep epoch home-cage recordings performed in a familiar room, followed by a Novel MAZE running epoch (~45 minutes) in which the animals were transferred to a novel room, and water-rewarded to run on a novel maze. These mazes were either A) a wooden 1.6m linear platform, B) a wooden 1m diameter circular platform or C) a 2m metal linear platform. Animals were rewarded either at both ends of the linear platform, or at a predetermined location on the circular platform. The animal was gently encouraged to run unidirectionally on the circular platform. After the MAZE epochs the animals were transferred back to their home-cage in the familiar room where a long (~4 hour) POST rest/sleep was recorded. All eight sessions were concatenated from the PRE, MAZE, and POST recording epochs. In addition to hippocampal electrophysiological recordings, neck EMG and head-mounted accelerometer signals were recorded, and the animal’s position during MAZE running epochs was tracked via head-mounted LEDs.\nThis dataset is from the [DANDI Archive](https://dandiarchive.org).\n\n<img src=\"https://dandiarchive.org/assets/logo-DbYqjGgV.svg\" alt=\"DANDI Archive Logo: a brain wearing a top hat\" style=\"width: 200px\" />",
+    "new_in_this_version": "New version published on DANDI on 2026-10-05.",
     "accessibility": "free access",
-    "released_at": "2020-02-29",
-    "region": [],
-    "species": [],
+    "released_at": "2026-10-05",
+    "region": [
+      "CA1 field of hippocampus",
+      "Ammon's horn"
+    ],
+    "species": [
+      "Rattus norvegicus"
+    ],
     "keywords": [
-      "Hippocampus-inspired",
-      "Mobile exploration",
-      "RatSLAM",
-      "WhiskEye robot"
+      "Long-Evans rat",
+      "Memory consolidation",
+      "Place cell",
+      "Sharp wave ripples",
+      "Spatial learning",
+      "local field potential",
+      "pyramidal cell"
     ],
     "experimental_approach": [
-      "behavior",
-      "computational modeling"
+      "electrophysiology",
+      "behavior"
     ],
     "techniques": [
-      "simulation"
+      "surgical technique",
+      "spike sorting",
+      "temporal filtering",
+      "multi-electrode extracellular electrophysiology"
     ],
-    "preparation": [
-      "in silico"
-    ],
+    "preparation": [],
     "study_targets": [
-      "Spatial memory"
+      "pyramidal neuron",
+      "Rattus norvegicus"
     ],
     "custodians": [
-      "Pearson, M. J."
+      "Grosmark, A. D."
     ],
     "contributors": [
-      "Struckmeier, O.",
-      "Pearson, M. J."
+      "Grosmark, A. D.",
+      "Buzsáki, G."
     ],
-    "projects": [
-      "WhiskEye Collected Datasets for Multisensory Integration and Representation Learning"
-    ],
+    "projects": [],
     "publications": [
-      "Struckmeier, O., Tiwari, K., Salman, M., Pearson, M. J., & Kyrki, V. (2019). ViTa-SLAM: A Bio-inspired Visuo-Tactile SLAM for Navigation while Interacting with Aliased Environments. 2019 IEEE International Conference on Cyborg and Bionic Systems (CBS), 97–103. https://doi.org/10.1109/cbs46900.2019.9114526\n[DOI: 10.1109/CBS46900.2019.9114526]\n[DOI: 10.1109/CBS46900.2019.9114526]: https://doi.org/10.1109/CBS46900.2019.9114526"
+      "Grosmark, A. D., & Buzsáki, G. (2016). Diversity in neural firing dynamics supports both rigid and learned hippocampal sequences. Science, 351(6280), 1440–1443. https://doi.org/10.1126/science.aad1935\n[DOI: 10.1126/science.aad1935]\n[DOI: 10.1126/science.aad1935]: https://doi.org/10.1126/science.aad1935",
+      "Chen, Z., Grosmark, A. D., Penagos, H., & Wilson, M. A. (2016). Uncovering representations of sleep-associated hippocampal ensemble spike activity. Scientific Reports, 6(1). https://doi.org/10.1038/srep32193\n[DOI: 10.1038/srep32193]\n[DOI: 10.1038/srep32193]: https://doi.org/10.1038/srep32193"
     ],
-    "doi": "10.25493/2ZBM-J1S",
+    "doi": "10.48324/dandi.000044/0.261005.2101",
     "license": {
       "label": "Creative Commons Attribution 4.0 International",
       "url": "https://creativecommons.org/licenses/by/4.0/legalcode"
     },
     "data_descriptor": {
-      "label": "hbp-d0000012_VITASLAM_data-descriptor.pdf",
-      "url": "https://data-proxy.ebrains.eu/api/v1/buckets/p25b4e-hbp-d0000012_VITASLAM_pub/hbp-d0000012_VITASLAM_data-descriptor.pdf?inline=true"
+      "label": "https://dandiarchive.org/dandiset/000044/0.261005.2101",
+      "url": "https://dandiarchive.org/dandiset/000044/0.261005.2101"
     },
-    "file_repository_id": "777ac8ef-a407-4911-bb45-a5b6cb89b192",
-    "page_link": "https://search.kg.ebrains.eu/instances/7246bb9d-5f8c-4281-a142-ab931f824f9c",
-    "download_link": "https://doi.org/10.25493/2ZBM-J1S",
+    "file_repository_id": null,
+    "page_link": "https://search.kg.ebrains.eu/instances/df94bfcd-e9f7-4a93-9c15-baa8f933d7cb",
+    "download_link": "https://doi.org/10.48324/dandi.000044/0.261005.2101",
     "identifiers": [
-      "https://kg.ebrains.eu/api/instances/7246bb9d-5f8c-4281-a142-ab931f824f9c",
-      "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/7246bb9d-5f8c-4281-a142-ab931f824f9c",
-      "https://doi.org/10.25493/2ZBM-J1S"
+      "https://kg.ebrains.eu/api/instances/df94bfcd-e9f7-4a93-9c15-baa8f933d7cb",
+      "https://doi.org/10.48324/dandi.000044/0.261005.2101"
     ],
     "source": "EBRAINS"
   },
@@ -7335,76 +7343,68 @@
     "source": "EBRAINS"
   },
   {
-    "source_id": "ebrains-df94bfcd-e9f7-4a93-9c15-baa8f933d7cb",
-    "id": "df94bfcd-e9f7-4a93-9c15-baa8f933d7cb",
+    "source_id": "ebrains-7246bb9d-5f8c-4281-a142-ab931f824f9c",
+    "id": "7246bb9d-5f8c-4281-a142-ab931f824f9c",
     "type": "dataset",
     "kg_type": [
       "Dataset version"
     ],
-    "name": "Diversity in neural firing dynamics supports both rigid and learned hippocampal sequences (0.261005.2101)",
-    "version": "0.261005.2101",
-    "description": "This data set is composed of eight bilateral silicon-probe multi-cellular electrophysiological recordings performed on four male Long-Evans rats in the Buzsáki lab at NYU. These recordings were performed to assess the effect of novel spatial learning on hippocampal CA1 neural firing and LFP patterns in naïve animals. Each session consisted of a long (~4 hour) PRE rest/sleep epoch home-cage recordings performed in a familiar room, followed by a Novel MAZE running epoch (~45 minutes) in which the animals were transferred to a novel room, and water-rewarded to run on a novel maze. These mazes were either A) a wooden 1.6m linear platform, B) a wooden 1m diameter circular platform or C) a 2m metal linear platform. Animals were rewarded either at both ends of the linear platform, or at a predetermined location on the circular platform. The animal was gently encouraged to run unidirectionally on the circular platform. After the MAZE epochs the animals were transferred back to their home-cage in the familiar room where a long (~4 hour) POST rest/sleep was recorded. All eight sessions were concatenated from the PRE, MAZE, and POST recording epochs. In addition to hippocampal electrophysiological recordings, neck EMG and head-mounted accelerometer signals were recorded, and the animal’s position during MAZE running epochs was tracked via head-mounted LEDs.\nThis dataset is from the [DANDI Archive](https://dandiarchive.org).\n\n<img src=\"https://dandiarchive.org/assets/logo-DbYqjGgV.svg\" alt=\"DANDI Archive Logo: a brain wearing a top hat\" style=\"width: 200px\" />",
-    "new_in_this_version": "New version published on DANDI on 2026-10-05.",
+    "name": "Visual Tactile data collected by simulated WhiskEye robot for ViTa-SLAM study",
+    "version": null,
+    "description": "Visual tactile sensory data collected from a simulated instance of a WhiskEye robot during mobile exploration. This was used to demonstrate a multi-modal spatial navigation system developed as part of larger project task within the Human Brain Project called ViTa-SLAM (Visuo-Tactile Simultaneous Localization And Mapping).",
+    "new_in_this_version": null,
     "accessibility": "free access",
-    "released_at": "2026-10-05",
-    "region": [
-      "CA1 field of hippocampus",
-      "Ammon's horn"
-    ],
-    "species": [
-      "Rattus norvegicus"
-    ],
+    "released_at": "2020-02-29",
+    "region": [],
+    "species": [],
     "keywords": [
-      "Long-Evans rat",
-      "Memory consolidation",
-      "Place cell",
-      "Sharp wave ripples",
-      "Spatial learning",
-      "local field potential",
-      "pyramidal cell"
+      "Hippocampus-inspired",
+      "Mobile exploration",
+      "RatSLAM",
+      "WhiskEye robot"
     ],
     "experimental_approach": [
-      "electrophysiology",
-      "behavior"
+      "behavior",
+      "computational modeling"
     ],
     "techniques": [
-      "surgical technique",
-      "spike sorting",
-      "temporal filtering",
-      "multi-electrode extracellular electrophysiology"
+      "simulation"
     ],
-    "preparation": [],
+    "preparation": [
+      "in silico"
+    ],
     "study_targets": [
-      "pyramidal neuron",
-      "Rattus norvegicus"
+      "Spatial memory"
     ],
     "custodians": [
-      "Grosmark, A. D."
+      "Pearson, M. J."
     ],
     "contributors": [
-      "Grosmark, A. D.",
-      "Buzsáki, G."
+      "Struckmeier, O.",
+      "Pearson, M. J."
     ],
-    "projects": [],
+    "projects": [
+      "WhiskEye Collected Datasets for Multisensory Integration and Representation Learning"
+    ],
     "publications": [
-      "Grosmark, A. D., & Buzsáki, G. (2016). Diversity in neural firing dynamics supports both rigid and learned hippocampal sequences. Science, 351(6280), 1440–1443. https://doi.org/10.1126/science.aad1935\n[DOI: 10.1126/science.aad1935]\n[DOI: 10.1126/science.aad1935]: https://doi.org/10.1126/science.aad1935",
-      "Chen, Z., Grosmark, A. D., Penagos, H., & Wilson, M. A. (2016). Uncovering representations of sleep-associated hippocampal ensemble spike activity. Scientific Reports, 6(1). https://doi.org/10.1038/srep32193\n[DOI: 10.1038/srep32193]\n[DOI: 10.1038/srep32193]: https://doi.org/10.1038/srep32193"
+      "Struckmeier, O., Tiwari, K., Salman, M., Pearson, M. J., & Kyrki, V. (2019). ViTa-SLAM: A Bio-inspired Visuo-Tactile SLAM for Navigation while Interacting with Aliased Environments. 2019 IEEE International Conference on Cyborg and Bionic Systems (CBS), 97–103. https://doi.org/10.1109/cbs46900.2019.9114526\n[DOI: 10.1109/CBS46900.2019.9114526]\n[DOI: 10.1109/CBS46900.2019.9114526]: https://doi.org/10.1109/CBS46900.2019.9114526"
     ],
-    "doi": "10.48324/dandi.000044/0.261005.2101",
+    "doi": "10.25493/2ZBM-J1S",
     "license": {
       "label": "Creative Commons Attribution 4.0 International",
       "url": "https://creativecommons.org/licenses/by/4.0/legalcode"
     },
     "data_descriptor": {
-      "label": "https://dandiarchive.org/dandiset/000044/0.261005.2101",
-      "url": "https://dandiarchive.org/dandiset/000044/0.261005.2101"
+      "label": "hbp-d0000012_VITASLAM_data-descriptor.pdf",
+      "url": "https://data-proxy.ebrains.eu/api/v1/buckets/p25b4e-hbp-d0000012_VITASLAM_pub/hbp-d0000012_VITASLAM_data-descriptor.pdf?inline=true"
     },
-    "file_repository_id": null,
-    "page_link": "https://search.kg.ebrains.eu/instances/df94bfcd-e9f7-4a93-9c15-baa8f933d7cb",
-    "download_link": "https://doi.org/10.48324/dandi.000044/0.261005.2101",
+    "file_repository_id": "777ac8ef-a407-4911-bb45-a5b6cb89b192",
+    "page_link": "https://search.kg.ebrains.eu/instances/7246bb9d-5f8c-4281-a142-ab931f824f9c",
+    "download_link": "https://doi.org/10.25493/2ZBM-J1S",
     "identifiers": [
-      "https://kg.ebrains.eu/api/instances/df94bfcd-e9f7-4a93-9c15-baa8f933d7cb",
-      "https://doi.org/10.48324/dandi.000044/0.261005.2101"
+      "https://kg.ebrains.eu/api/instances/7246bb9d-5f8c-4281-a142-ab931f824f9c",
+      "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/7246bb9d-5f8c-4281-a142-ab931f824f9c",
+      "https://doi.org/10.25493/2ZBM-J1S"
     ],
     "source": "EBRAINS"
   },
@@ -9763,76 +9763,6 @@
     "source": "EBRAINS"
   },
   {
-    "source_id": "ebrains-5da05ab3-20ce-4190-b612-155abf84ba56",
-    "id": "5da05ab3-20ce-4190-b612-155abf84ba56",
-    "type": "dataset",
-    "kg_type": [
-      "Dataset version"
-    ],
-    "name": "3D atlas locations of tetrode recordings in rats performing a cross-modal memory recall task (v1)",
-    "version": "v1",
-    "description": "This dataset provides coordinates describing the 3D locations in the Waxholm Space (WHS) rat brain atlas of 27 tetrodes placed in subject r14 of the experiment of [Fiorilli et al. (2022)](10.25493/AM91-2D). Histological sections stained for Cresyl violet showing lesioning caused by the tetrodes were registered to the WHS rat brain atlas v3 using the [QuickNII](https://search.kg.ebrains.eu/?facet_type[0]=Dataset&category=Software&q=quicknii#d8d0abf0-aa7a-4be9-8fe4-34b36db7a039) software. The atlas-registered images were used to find WHS rat brain coordinates representing the tetrode track locations. The coordinates were thereafter transformed to 3D atlas cylinder representations using the Locare workflow. The JSON file shared here follows the locareCylinder schema ([https://github.com/Neural-Systems-at-UIO/LocareJSON](https://github.com/Neural-Systems-at-UIO/LocareJSON)), making the 3D brain atlas representation of the data available for visualisation and spatial queries.",
-    "new_in_this_version": "This version contains a LocareJSON file defining a cylindrical object in the Waxholm Space rat brain atlas representing the location of 25 tetrodes placed in one subject.",
-    "accessibility": "free access",
-    "released_at": "2023-10-26",
-    "region": [],
-    "species": [
-      "Rattus norvegicus"
-    ],
-    "keywords": [
-      "Locare workflow"
-    ],
-    "experimental_approach": [
-      "informatics",
-      "anatomy"
-    ],
-    "techniques": [
-      "interpolation",
-      "affine image registration",
-      "spatial registration"
-    ],
-    "preparation": [
-      "in silico"
-    ],
-    "study_targets": [
-      "anatomical location",
-      "recording device"
-    ],
-    "custodians": [
-      "Leergaard, T. B."
-    ],
-    "contributors": [
-      "Reiten, I.",
-      "Ovsthus, M.",
-      "Schlegel, U.",
-      "Blixhavn, C. H.",
-      "Leergaard, T. B."
-    ],
-    "projects": [
-      "Data location represented in 3D brain atlases using the Locare workflow"
-    ],
-    "publications": [
-      "Blixhavn, C. H., Reiten, I., Kleven, H., Øvsthus, M., Yates, S. C., Schlegel, U., Puchades, M. A., Schmid, O., Bjaalie, J. G., Bjerke, I. E., & Leergaard, T. B. (2024). The Locare workflow: representing neuroscience data locations as geometric objects in 3D brain atlases. Frontiers in Neuroinformatics, 18. https://doi.org/10.3389/fninf.2024.1284107\n[DOI: 10.3389/fninf.2024.1284107]\n[DOI: 10.3389/fninf.2024.1284107]: https://doi.org/10.3389/fninf.2024.1284107"
-    ],
-    "doi": "10.25493/T5VW-SRJ",
-    "license": {
-      "label": "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
-    },
-    "data_descriptor": {
-      "label": "https://data-proxy.ebrains.eu/api/permalinks/75ac7603-3374-4ca9-ada5-4d3addcb069e",
-      "url": "https://data-proxy.ebrains.eu/api/permalinks/75ac7603-3374-4ca9-ada5-4d3addcb069e?inline=true"
-    },
-    "file_repository_id": "3cfe11cf-c428-4f36-9d7a-6e5da33950f6",
-    "page_link": "https://search.kg.ebrains.eu/instances/5da05ab3-20ce-4190-b612-155abf84ba56",
-    "download_link": "https://doi.org/10.25493/T5VW-SRJ",
-    "identifiers": [
-      "https://kg.ebrains.eu/api/instances/5da05ab3-20ce-4190-b612-155abf84ba56",
-      "https://doi.org/10.25493/T5VW-SRJ"
-    ],
-    "source": "EBRAINS"
-  },
-  {
     "source_id": "ebrains-d56d6bd3-1b24-4f1e-97c3-637bf8e9231b",
     "id": "d56d6bd3-1b24-4f1e-97c3-637bf8e9231b",
     "type": "dataset",
@@ -9901,6 +9831,76 @@
       "https://kg.ebrains.eu/api/instances/d56d6bd3-1b24-4f1e-97c3-637bf8e9231b",
       "https://nexus.humanbrainproject.org/v0/data/minds/core/dataset/v1.0.0/d56d6bd3-1b24-4f1e-97c3-637bf8e9231b",
       "https://doi.org/10.25493/KR92-C33"
+    ],
+    "source": "EBRAINS"
+  },
+  {
+    "source_id": "ebrains-5da05ab3-20ce-4190-b612-155abf84ba56",
+    "id": "5da05ab3-20ce-4190-b612-155abf84ba56",
+    "type": "dataset",
+    "kg_type": [
+      "Dataset version"
+    ],
+    "name": "3D atlas locations of tetrode recordings in rats performing a cross-modal memory recall task (v1)",
+    "version": "v1",
+    "description": "This dataset provides coordinates describing the 3D locations in the Waxholm Space (WHS) rat brain atlas of 27 tetrodes placed in subject r14 of the experiment of [Fiorilli et al. (2022)](10.25493/AM91-2D). Histological sections stained for Cresyl violet showing lesioning caused by the tetrodes were registered to the WHS rat brain atlas v3 using the [QuickNII](https://search.kg.ebrains.eu/?facet_type[0]=Dataset&category=Software&q=quicknii#d8d0abf0-aa7a-4be9-8fe4-34b36db7a039) software. The atlas-registered images were used to find WHS rat brain coordinates representing the tetrode track locations. The coordinates were thereafter transformed to 3D atlas cylinder representations using the Locare workflow. The JSON file shared here follows the locareCylinder schema ([https://github.com/Neural-Systems-at-UIO/LocareJSON](https://github.com/Neural-Systems-at-UIO/LocareJSON)), making the 3D brain atlas representation of the data available for visualisation and spatial queries.",
+    "new_in_this_version": "This version contains a LocareJSON file defining a cylindrical object in the Waxholm Space rat brain atlas representing the location of 25 tetrodes placed in one subject.",
+    "accessibility": "free access",
+    "released_at": "2023-10-26",
+    "region": [],
+    "species": [
+      "Rattus norvegicus"
+    ],
+    "keywords": [
+      "Locare workflow"
+    ],
+    "experimental_approach": [
+      "informatics",
+      "anatomy"
+    ],
+    "techniques": [
+      "interpolation",
+      "affine image registration",
+      "spatial registration"
+    ],
+    "preparation": [
+      "in silico"
+    ],
+    "study_targets": [
+      "anatomical location",
+      "recording device"
+    ],
+    "custodians": [
+      "Leergaard, T. B."
+    ],
+    "contributors": [
+      "Reiten, I.",
+      "Ovsthus, M.",
+      "Schlegel, U.",
+      "Blixhavn, C. H.",
+      "Leergaard, T. B."
+    ],
+    "projects": [
+      "Data location represented in 3D brain atlases using the Locare workflow"
+    ],
+    "publications": [
+      "Blixhavn, C. H., Reiten, I., Kleven, H., Øvsthus, M., Yates, S. C., Schlegel, U., Puchades, M. A., Schmid, O., Bjaalie, J. G., Bjerke, I. E., & Leergaard, T. B. (2024). The Locare workflow: representing neuroscience data locations as geometric objects in 3D brain atlases. Frontiers in Neuroinformatics, 18. https://doi.org/10.3389/fninf.2024.1284107\n[DOI: 10.3389/fninf.2024.1284107]\n[DOI: 10.3389/fninf.2024.1284107]: https://doi.org/10.3389/fninf.2024.1284107"
+    ],
+    "doi": "10.25493/T5VW-SRJ",
+    "license": {
+      "label": "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
+    },
+    "data_descriptor": {
+      "label": "https://data-proxy.ebrains.eu/api/permalinks/75ac7603-3374-4ca9-ada5-4d3addcb069e",
+      "url": "https://data-proxy.ebrains.eu/api/permalinks/75ac7603-3374-4ca9-ada5-4d3addcb069e?inline=true"
+    },
+    "file_repository_id": "3cfe11cf-c428-4f36-9d7a-6e5da33950f6",
+    "page_link": "https://search.kg.ebrains.eu/instances/5da05ab3-20ce-4190-b612-155abf84ba56",
+    "download_link": "https://doi.org/10.25493/T5VW-SRJ",
+    "identifiers": [
+      "https://kg.ebrains.eu/api/instances/5da05ab3-20ce-4190-b612-155abf84ba56",
+      "https://doi.org/10.25493/T5VW-SRJ"
     ],
     "source": "EBRAINS"
   },

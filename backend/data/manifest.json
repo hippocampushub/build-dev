@@ -2,8 +2,8 @@
   "sources": {
     "neuromorpho": {
       "source": "Neuromorpho",
-      "fetched_at": "2026-11-29T05:42:34+00:00",
-      "duration_seconds": 14.8,
+      "fetched_at": "2026-11-30T06:17:52+00:00",
+      "duration_seconds": 11.2,
       "collections": {
         "morphologies": {
           "file": "neuromorpho/morphologies.json",
@@ -13,8 +13,8 @@
     },
     "modeldb": {
       "source": "ModelDB",
-      "fetched_at": "2026-11-29T05:46:00+00:00",
-      "duration_seconds": 206.8,
+      "fetched_at": "2026-11-30T06:18:01+00:00",
+      "duration_seconds": 8.3,
       "collections": {
         "models": {
           "file": "modeldb/models.json",
@@ -24,8 +24,8 @@
     },
     "ebrains": {
       "source": "EBRAINS",
-      "fetched_at": "2026-11-29T05:46:34+00:00",
-      "duration_seconds": 33.9,
+      "fetched_at": "2026-11-30T06:18:36+00:00",
+      "duration_seconds": 35.7,
       "collections": {
         "datasets": {
           "file": "ebrains/datasets.json",
@@ -39,8 +39,8 @@
     },
     "internal": {
       "source": "INTERNAL",
-      "fetched_at": "2026-11-29T05:42:19+00:00",
-      "duration_seconds": 1.9,
+      "fetched_at": "2026-11-30T06:17:41+00:00",
+      "duration_seconds": 1.7,
       "collections": {
         "morphologies": {
           "file": "internal/morphologies.json",
@@ -54,8 +54,8 @@
     },
     "hippocampome": {
       "source": "Hippocampome",
-      "fetched_at": "2026-11-29T05:46:36+00:00",
-      "duration_seconds": 1.2,
+      "fetched_at": "2026-11-30T06:18:37+00:00",
+      "duration_seconds": 0.8,
       "collections": {
         "neuron_types": {
           "file": "hippocampome/neuron_types.json",
@@ -68,5 +68,5 @@
       }
     }
   },
-  "updated_at": "2026-11-29T05:46:36+00:00"
+  "updated_at": "2026-11-30T06:18:37+00:00"
 }
