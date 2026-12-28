@@ -16985,5 +16985,177 @@
     "url": "https://modeldb.science/getModelFile?model=2017004&file=CA1PyrIschemicModel%2Fmod%2Fnmda.mod"
    }
   ]
+ },
+ "2041709": {
+  "ver_date": "2026-12-27T15:12:56.919725+00:00",
+  "origin": "zip",
+  "readme_link": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FREADME.docx",
+  "model_files": [
+   {
+    "label": "PYR_KA.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_KA.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_KA.mod"
+   },
+   {
+    "label": "PYR_KIR.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_KIR.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_KIR.mod"
+   },
+   {
+    "label": "PYR_KM.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_KM.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_KM.mod"
+   },
+   {
+    "label": "PYR_KV.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_KV.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_KV.mod"
+   },
+   {
+    "label": "PYR_LKG1.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_LKG1.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_LKG1.mod"
+   },
+   {
+    "label": "PYR_LKG3.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_LKG3.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_LKG3.mod"
+   },
+   {
+    "label": "PYR_NA12noAF.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_NA12noAF.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_NA12noAF.mod"
+   },
+   {
+    "label": "PYR_NA12wAF.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_NA12wAF.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_NA12wAF.mod"
+   },
+   {
+    "label": "PYR_NA16noAF.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_NA16noAF.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_NA16noAF.mod"
+   },
+   {
+    "label": "PYR_NA16wAF.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_NA16wAF.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_NA16wAF.mod"
+   },
+   {
+    "label": "Pyr_sine.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav12/Pyr_sine.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPyr_sine.mod"
+   },
+   {
+    "label": "PYR_KA.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_KA.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_KA.mod"
+   },
+   {
+    "label": "PYR_KIR.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_KIR.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_KIR.mod"
+   },
+   {
+    "label": "PYR_KM.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_KM.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_KM.mod"
+   },
+   {
+    "label": "PYR_KV.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_KV.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_KV.mod"
+   },
+   {
+    "label": "PYR_LKG1.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_LKG1.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_LKG1.mod"
+   },
+   {
+    "label": "PYR_LKG3.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_LKG3.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_LKG3.mod"
+   },
+   {
+    "label": "PYR_NA12noAF.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_NA12noAF.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_NA12noAF.mod"
+   },
+   {
+    "label": "PYR_NA12wAF.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_NA12wAF.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_NA12wAF.mod"
+   },
+   {
+    "label": "PYR_NA16noAF.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_NA16noAF.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_NA16noAF.mod"
+   },
+   {
+    "label": "PYR_NA16wAF.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_NA16wAF.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_NA16wAF.mod"
+   },
+   {
+    "label": "Pyr_sine.mod",
+    "path": "AllModelVersions/PYRcell_AFHFonallNav16/Pyr_sine.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPyr_sine.mod"
+   },
+   {
+    "label": "PYR_KA.mod",
+    "path": "AllModelVersions/PYRcell_NoAFHF/PYR_KA.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_KA.mod"
+   },
+   {
+    "label": "PYR_KIR.mod",
+    "path": "AllModelVersions/PYRcell_NoAFHF/PYR_KIR.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_KIR.mod"
+   },
+   {
+    "label": "PYR_KM.mod",
+    "path": "AllModelVersions/PYRcell_NoAFHF/PYR_KM.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_KM.mod"
+   },
+   {
+    "label": "PYR_KV.mod",
+    "path": "AllModelVersions/PYRcell_NoAFHF/PYR_KV.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_KV.mod"
+   },
+   {
+    "label": "PYR_LKG1.mod",
+    "path": "AllModelVersions/PYRcell_NoAFHF/PYR_LKG1.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_LKG1.mod"
+   },
+   {
+    "label": "PYR_LKG3.mod",
+    "path": "AllModelVersions/PYRcell_NoAFHF/PYR_LKG3.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_LKG3.mod"
+   },
+   {
+    "label": "PYR_NA12noAF.mod",
+    "path": "AllModelVersions/PYRcell_NoAFHF/PYR_NA12noAF.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_NA12noAF.mod"
+   },
+   {
+    "label": "PYR_NA12wAF.mod",
+    "path": "AllModelVersions/PYRcell_NoAFHF/PYR_NA12wAF.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_NA12wAF.mod"
+   },
+   {
+    "label": "PYR_NA16noAF.mod",
+    "path": "AllModelVersions/PYRcell_NoAFHF/PYR_NA16noAF.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_NA16noAF.mod"
+   },
+   {
+    "label": "PYR_NA16wAF.mod",
+    "path": "AllModelVersions/PYRcell_NoAFHF/PYR_NA16wAF.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_NA16wAF.mod"
+   },
+   {
+    "label": "Pyr_sine.mod",
+    "path": "AllModelVersions/PYRcell_NoAFHF/Pyr_sine.mod",
+    "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPyr_sine.mod"
+   }
+  ]
  }
 }

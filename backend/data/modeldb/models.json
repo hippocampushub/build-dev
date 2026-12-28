@@ -23018,5 +23018,214 @@
     "updated": "2024-05-25T03:04:47.620372+00:00",
     "type": "single",
     "source": "ModelDB"
+  },
+  {
+    "source_id": "model_db-2041709",
+    "id": "2041709",
+    "name": "Dual Sodium Channel Pyramidal Cell With FHF-Mediated Spike Frequency Adaptation",
+    "class_id": 19,
+    "description": "Spike frequency adaptation (SFA), defined as the action potential-driven gradual decline in intrinsic excitability, plays an important role in shaping neural network activity and in suppressing initiation of epileptic seizures. One molecular mechanism underlying SFA and seizure suppression entails the long-term block of voltage-gated sodium channels by A-type isoforms of fibroblast growth factor homologous factor (A-FHFs). However, it has been unclear precisely how sodium channel block can drive SFA. Recordings from hippocampal pyramidal neuron dendrites and simulations using single-compartment neuron models have shown that spike-driven decrease of sodium channel availability reduces spike amplitude (attenuation) without inducing SFA. We show here that SFA can be achieved in a multi-compartment neuron model assuming two sodium channels differentially distributed along the axon initial segment: a distally biased ‘trigger’ channel analogous to Nav1.6 that activates/inactivates at more negative potentials and subject to A-FHF-mediated long-term block, and a proximally biased ‘actuator’ channel analogous to Nav1.2 that activates/inactivates at higher potentials with less A-FHF occupancy and long-term block. Other contributing features to SFA in the model are spike-driven rundown of the sodium window current and high axial resistance across the cytoplasm of the axon initial segment that increasingly delay the opening of distal trigger channels. These model parameters are consistent with new electrophysiological and biochemical data. Model neurons of this design exhibit SFA with little spike attenuation over a wide range of driving current inputs.",
+    "channels": [
+      "I Sodium"
+    ],
+    "cell_types": [
+      "Hippocampus CA1 pyramidal GLU cell"
+    ],
+    "page_link": "https://modeldb.science/2041709",
+    "download_link": "https://modeldb.science/download/2041709",
+    "github_link": "https://github.com/ModelDBRepository/2041709",
+    "model_types": [
+      "Neuron or other electrically excitable cell"
+    ],
+    "model_concepts": [
+      "Axonal Action Potentials",
+      "Spike Frequency Adaptation"
+    ],
+    "implementers": [],
+    "modeling_application": [
+      "NEURON"
+    ],
+    "receptors": [],
+    "regions": [
+      "Hippocampus"
+    ],
+    "genes": [
+      "Nav1.2 SCN2A",
+      "Nav1.6 SCN8A"
+    ],
+    "transmitters": [],
+    "papers": [],
+    "readme_link": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FREADME.docx",
+    "model_files": [
+      {
+        "label": "PYR_KA.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_KA.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_KA.mod"
+      },
+      {
+        "label": "PYR_KIR.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_KIR.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_KIR.mod"
+      },
+      {
+        "label": "PYR_KM.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_KM.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_KM.mod"
+      },
+      {
+        "label": "PYR_KV.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_KV.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_KV.mod"
+      },
+      {
+        "label": "PYR_LKG1.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_LKG1.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_LKG1.mod"
+      },
+      {
+        "label": "PYR_LKG3.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_LKG3.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_LKG3.mod"
+      },
+      {
+        "label": "PYR_NA12noAF.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_NA12noAF.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_NA12noAF.mod"
+      },
+      {
+        "label": "PYR_NA12wAF.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_NA12wAF.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_NA12wAF.mod"
+      },
+      {
+        "label": "PYR_NA16noAF.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_NA16noAF.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_NA16noAF.mod"
+      },
+      {
+        "label": "PYR_NA16wAF.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav12/PYR_NA16wAF.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPYR_NA16wAF.mod"
+      },
+      {
+        "label": "Pyr_sine.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav12/Pyr_sine.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav12%2FPyr_sine.mod"
+      },
+      {
+        "label": "PYR_KA.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_KA.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_KA.mod"
+      },
+      {
+        "label": "PYR_KIR.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_KIR.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_KIR.mod"
+      },
+      {
+        "label": "PYR_KM.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_KM.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_KM.mod"
+      },
+      {
+        "label": "PYR_KV.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_KV.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_KV.mod"
+      },
+      {
+        "label": "PYR_LKG1.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_LKG1.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_LKG1.mod"
+      },
+      {
+        "label": "PYR_LKG3.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_LKG3.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_LKG3.mod"
+      },
+      {
+        "label": "PYR_NA12noAF.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_NA12noAF.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_NA12noAF.mod"
+      },
+      {
+        "label": "PYR_NA12wAF.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_NA12wAF.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_NA12wAF.mod"
+      },
+      {
+        "label": "PYR_NA16noAF.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_NA16noAF.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_NA16noAF.mod"
+      },
+      {
+        "label": "PYR_NA16wAF.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav16/PYR_NA16wAF.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPYR_NA16wAF.mod"
+      },
+      {
+        "label": "Pyr_sine.mod",
+        "path": "AllModelVersions/PYRcell_AFHFonallNav16/Pyr_sine.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_AFHFonallNav16%2FPyr_sine.mod"
+      },
+      {
+        "label": "PYR_KA.mod",
+        "path": "AllModelVersions/PYRcell_NoAFHF/PYR_KA.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_KA.mod"
+      },
+      {
+        "label": "PYR_KIR.mod",
+        "path": "AllModelVersions/PYRcell_NoAFHF/PYR_KIR.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_KIR.mod"
+      },
+      {
+        "label": "PYR_KM.mod",
+        "path": "AllModelVersions/PYRcell_NoAFHF/PYR_KM.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_KM.mod"
+      },
+      {
+        "label": "PYR_KV.mod",
+        "path": "AllModelVersions/PYRcell_NoAFHF/PYR_KV.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_KV.mod"
+      },
+      {
+        "label": "PYR_LKG1.mod",
+        "path": "AllModelVersions/PYRcell_NoAFHF/PYR_LKG1.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_LKG1.mod"
+      },
+      {
+        "label": "PYR_LKG3.mod",
+        "path": "AllModelVersions/PYRcell_NoAFHF/PYR_LKG3.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_LKG3.mod"
+      },
+      {
+        "label": "PYR_NA12noAF.mod",
+        "path": "AllModelVersions/PYRcell_NoAFHF/PYR_NA12noAF.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_NA12noAF.mod"
+      },
+      {
+        "label": "PYR_NA12wAF.mod",
+        "path": "AllModelVersions/PYRcell_NoAFHF/PYR_NA12wAF.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_NA12wAF.mod"
+      },
+      {
+        "label": "PYR_NA16noAF.mod",
+        "path": "AllModelVersions/PYRcell_NoAFHF/PYR_NA16noAF.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_NA16noAF.mod"
+      },
+      {
+        "label": "PYR_NA16wAF.mod",
+        "path": "AllModelVersions/PYRcell_NoAFHF/PYR_NA16wAF.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPYR_NA16wAF.mod"
+      },
+      {
+        "label": "Pyr_sine.mod",
+        "path": "AllModelVersions/PYRcell_NoAFHF/Pyr_sine.mod",
+        "url": "https://modeldb.science/getModelFile?model=2041709&file=AllModelVersions%2FPYRcell_NoAFHF%2FPyr_sine.mod"
+      }
+    ],
+    "created": "2026-12-27T15:12:56.919725+00:00",
+    "updated": "2026-12-27T15:12:56.919725+00:00",
+    "type": "single",
+    "source": "ModelDB"
   }
 ]
