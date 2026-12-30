@@ -3706,7 +3706,7 @@
         "version": "2.0",
         "description": "Python 3 compatible",
         "source": "https://data-proxy.ebrains.eu/api/v1/buckets/pc0a33-hippocampus_optimization?prefix=rat/CA1/v4.0.5/optimizations_Python3/CA1_int_bAC_980120A_20190329120234/",
-        "parameters": null,
+        "parameters": "https://data-proxy.ebrains.eu/api/v1/buckets/pc0a33-hippocampus_optimization/rat/CA1/v4.0.5/optimizations_Python3/CA1_int_bAC_980120A_20190329120234/CA1_int_bAC_980120A_20190329120234_meta.json",
         "morphology": "https://data-proxy.ebrains.eu/api/v1/buckets/pc0a33-Migliore_2018_CA1/models/CA1_int_cNAC_980120A_20180119155115/CA1_int_cNAC_980120A_20180119155115/morphology/980120A.asc",
         "code_format": "application/vnd.bluebrainproject.bluepyopt",
         "license": null,
